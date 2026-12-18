@@ -37,6 +37,10 @@ base = {
 (out_dir / "base.js").write_text("window.PUJAS = " + json.dumps(base, ensure_ascii=False) + ";\n", encoding="utf-8")
 for code, _ in available:
     data = json.loads((ROOT / f"content/i18n/{code}.json").read_text(encoding="utf-8"))
+    # Prólogo, prefacio y cómo hacer la puja (content/intro/<idioma>.json)
+    intro = ROOT / f"content/intro/{code}.json"
+    if intro.exists():
+        data["intro"] = json.loads(intro.read_text(encoding="utf-8"))
     (out_dir / f"{code}.js").write_text(
         "(window.PUJAS_I18N = window.PUJAS_I18N || {})." + code + " = " + json.dumps(data, ensure_ascii=False) + ";\n",
         encoding="utf-8")

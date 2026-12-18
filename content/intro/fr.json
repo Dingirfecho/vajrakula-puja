@@ -1,0 +1,330 @@
+{
+ "ui": {
+  "nav": "Avant les pratiques",
+  "foreword": "Avant-propos",
+  "preface": "Préface",
+  "puja": "Comment faire la puja",
+  "plate": "Le plateau de la puja",
+  "plateHint": "Touche une offrande pour voir ce que c'est.",
+  "center": "Centre",
+  "dirs": {
+   "n": "N",
+   "s": "S",
+   "e": "E",
+   "w": "O"
+  }
+ },
+ "foreword": {
+  "title": "Avant-propos",
+  "by": "Lama Fede Andino",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Quand Lama Sherab m'a parlé du rêve qui a marqué le début des 108 prières de la terre d'Oddiyana, j'ai été comblé de joie."
+   },
+   {
+    "t": "p",
+    "x": "Non seulement parce qu'il s'agit d'une nouvelle transmission qui est apparue, mais parce que c'est une nouvelle transmission qui s'attaque au méta-problème de la transmission, qui est aujourd'hui, je dirais, le problème principal de tout le Vajrayana."
+   },
+   {
+    "t": "p",
+    "x": "Laissez-moi l'expliquer brièvement : le Vajrayana est la transmission d'une expérience de l'Éveil, située dans un contexte très particulier. Le contexte du Vajrayana est celui de la persécution par les écoles bouddhistes plus orthodoxes et par les écoles non bouddhistes, qui en vinrent à dominer l'Inde à l'époque de l'essor du Vajrayana."
+   },
+   {
+    "t": "p",
+    "x": "La transmission était, et reste, orale. Le problème principal d'un Kula (un clan tantrique) était d'être découvert. C'est pourquoi toute transmission était orale et pouvait être niée."
+   },
+   {
+    "t": "p",
+    "x": "Même lorsque le Vajrayana s'est institutionnalisé dans des lieux comme le Tibet, cela a créé une tension : les instructions les plus importantes ont toujours été enseignées oralement, sans transmission écrite."
+   },
+   {
+    "t": "p",
+    "x": "Cela a engendré une exclusion, mais plutôt que le produit d'un élitisme, c'était le résultat de la persécution. Les enseignements vraiment importants (ceux qui pouvaient attirer la persécution) restaient oraux et adaptés à chaque pratiquant."
+   },
+   {
+    "t": "p",
+    "x": "Aujourd'hui, cependant, la situation est tout autre. Beaucoup de gens ne sont pas ouvertement persécutés ni condamnés pour leurs croyances. Et ils veulent une voie plus directe vers ce qu'ils ressentent comme une bonne manière de pratiquer : prier les divinités avec des mantras."
+   },
+   {
+    "t": "p",
+    "x": "Notre position a toujours été, cependant, qu'il faut garder les anciennes règles, telles que les tantras eux-mêmes les établissent. Pourquoi ? Parce qu'elles produisent un type particulier d'expérience, qui est l'essentiel à transmettre. Le Tantra étant une voie expérientielle, ce qui doit avant tout être transmis, c'est l'expérience de l'Éveil."
+   },
+   {
+    "t": "p",
+    "x": "Comment concilier ces deux positions ?"
+   },
+   {
+    "t": "p",
+    "x": "Ce livre est une voie."
+   },
+   {
+    "t": "p",
+    "x": "En offrant une manière particulière de prier, sans toutes les exigences, Lama Sherab a ouvert un pont entre les désirs et les expériences."
+   },
+   {
+    "t": "p",
+    "x": "Est-ce la même chose qu'une initiation et une formation en règle ? Bien sûr que non. À titre de comparaison, notre Voie de base de la divinité représente deux ans de formation, avec de multiples initiations et un accompagnement personnalisé qui va jusqu'à l'interprétation de rêves particuliers. Un livre ne peut pas offrir cela."
+   },
+   {
+    "t": "p",
+    "x": "Ce qu'il peut offrir, c'est un premier aperçu et un premier contact."
+   },
+   {
+    "t": "p",
+    "x": "Et à cet égard, le livre de Lama Sherab est sans égal. Si tu as toujours voulu travailler avec les Bouddhas et les Bodhisattvas, sans être sûr de vouloir t'engager envers eux, ce livre est pour toi."
+   },
+   {
+    "t": "sign",
+    "x": "Lama Fede\nBuenos Aires, décembre 2025"
+   }
+  ]
+ },
+ "preface": {
+  "title": "Préface",
+  "by": "Lama Dorje Sherab",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Ce livre de prières, de pratiques et de pujas est un Upadesha. Le terme Upadesha recèle un autre livre entier de sens, développé au fil des siècles, mais pour faire simple : un Upadesha est une instruction personnelle composée par un maître pour un public donné à un moment donné."
+   },
+   {
+    "t": "p",
+    "x": "C'est pourquoi la grande majorité des Upadeshas ont été secrets au fil du temps. Le public visé était en particulier les disciples d'un Vajra Kula, un groupe pratiquant le Tantra bouddhiste sous un Guru authentique. Le moment visé était l'époque où ils vivent et l'étape de leur vie et de leur pratique où surgit l'Upadesha nécessaire. Même les Compagnons du Dharma sur la voie du Sutra donnent à leurs disciples divers upadeshas, naturellement secrets du fait des circonstances organiques des relations proches."
+   },
+   {
+    "t": "p",
+    "x": "Réfléchis à ceci : tu demandes conseil à un parent aimant, à ton ami le plus proche ou à ton mentor le plus cher, à un carrefour difficile et confus de ta vie. Il te raconte quelque chose de son propre chemin, mais l'adapte à ta situation. La sagesse surgit. Tu as une percée profonde et, d'une certaine façon, il t'aide à sauver ta propre vie et à l'élever hors de la fange et des ténèbres de l'ignorance. Avec quelle facilité donnes-tu cette expérience ? Est-ce seulement possible ?"
+   },
+   {
+    "t": "p",
+    "x": "Tu peux prendre l'essence du conseil et la façonner, intellectuellement et créativement, en quelque chose de commercialisable. Peut-être est-ce puissant et cela résonne-t-il chez beaucoup de gens dans le monde. Peut-être sont-ils réellement aidés et cela devient-il la base d'une guidance populaire durable. Est-ce encore la même chose que ce moment créé entre toi et ton allié proche ? Est-ce la même chose que cette conversation intime née de la confiance et de la vulnérabilité ?"
+   },
+   {
+    "t": "p",
+    "x": "La seule façon d'approcher cette expérience est de la partager dans le même alambic d'amour et de confiance, quand quelqu'un te demande conseil de la même manière."
+   },
+   {
+    "t": "p",
+    "x": "Et pourtant, cet enseignement de 108 pratiques et pujas est un Upadesha. En particulier, il vient de la tradition de la Vision Pure, c'est-à-dire qu'il est apparu d'une manière qui n'est ni karmique ni construite intellectuellement, mais qui naît de l'expérience des enseignements libérés de la lignée de maîtres qui nous ont précédés sur la voie de la liberté."
+   },
+   {
+    "t": "p",
+    "x": "D'une manière particulière, il est issu des enseignements de Sri Guru Vimalamitra, donnés dans le passé puis perdus. Aujourd'hui, à notre époque, ils surgissent de nouveau pour aider ceux qui vivent en cet âge difficile de souffrance amplifiée."
+   },
+   {
+    "t": "p",
+    "x": "Ceci est un Upadesha du cœur du grand Mahapandita Vimalamitra pour tous ceux qui vivent en ce temps et souhaitent invoquer les Bouddhas et les Bodhisattvas, leur faire des offrandes et demander leur aide."
+   },
+   {
+    "t": "p",
+    "x": "Pour des êtres ordinaires, il n'est pas possible d'avoir une relation sincère avec chaque être de tous les mondes, au point de pouvoir lui donner des conseils et des instructions personnels significatifs. Mais le Guru Vimalamitra n'est pas un être ordinaire. Cet incroyable Mahasiddha a atteint l'insurpassable Corps d'arc-en-ciel et se rend disponible à travers les cinq éléments pour bénir quiconque l'invoque. Il surgit comme fruit de ses Vœux de libérer de la souffrance tous les êtres errants, et c'est de cet engagement indestructible que ces instructions nous parviennent."
+   },
+   {
+    "t": "p",
+    "x": "Cependant, ce n'est pas la même chose que la voie du Vajrayana. Pour ceux qui reçoivent des initiations de la lignée de Vimalamitra sur cette voie, ce Guru ou une divinité des instructions est toujours inséparable de leur propre Guru physique. C'est une situation différente, dangereuse et merveilleuse. Ceux qui ont le courage de chercher cette voie devraient trouver au plus vite un Guru qualifié et s'entraîner selon les Trois Ensembles de Vœux."
+   },
+   {
+    "t": "p",
+    "x": "D'un autre côté, ce livre n'est pas entièrement séparé de ce genre de disciples, car il reste une manière de faire des offrandes et des requêtes à leur maître sous une forme de récitation et de pratique concise et accessible."
+   },
+   {
+    "t": "p",
+    "x": "Pour ceux qui sont nouveaux sur la voie et n'ont pas encore pris d'engagement ferme, ceci est une offrande d'un Ami du Dharma aimant nommé Vima, directement pour toi, pour t'aider dans toutes tes difficultés et tes doutes dans ce perpétuel brouillard de guerre que nous appelons le samsara."
+   },
+   {
+    "t": "p",
+    "x": "Pour ceux qui ont un pied au pays du Samaya et l'autre au pays des cœurs brisés, vous trouverez dans ce texte la sollicitude d'un grand maître, qui vous guide pour pratiquer, offrir et prier une myriade d'êtres compatissants prêts à venir à votre aide."
+   },
+   {
+    "t": "p",
+    "x": "Ainsi, le Guru Vimalamitra a choisi de nous faire un don précieux au-delà des mots. Il a construit pour nous un pont pour tous les êtres sincères qui souhaitent prier les Bouddhas, afin qu'ils puissent les rencontrer sur le chemin, là où ils sont."
+   },
+   {
+    "t": "p",
+    "x": "De tout mon cœur, j'aspire à ce que quiconque pose ne serait-ce que les yeux sur la couverture de ce texte établisse un lien profond et vertueux avec la voie et, en un rien de temps, se retrouve dans le royaume des Vainqueurs."
+   },
+   {
+    "t": "p",
+    "x": "Sarva Mangalam !"
+   },
+   {
+    "t": "sign",
+    "x": "Lama Dorje Sherab\nGresham, Oregon, décembre 2025"
+   }
+  ]
+ },
+ "puja": {
+  "title": "Comment faire la puja",
+  "by": "Les 108 pratiques de la terre d'Oddiyana",
+  "blocks": [
+   {
+    "t": "mantra",
+    "x": "NAMO TRI RATNA YA!"
+   },
+   {
+    "t": "p",
+    "x": "Pour ceux qui souhaitent louer et adresser des requêtes aux innombrables champs de Bouddhas et de Bodhisattvas dont les Kayas illusoires surgissent sans cesse pour aider les êtres errants du triple monde, voici la pratique qui rappelle et invoque le trésor de leurs bénédictions."
+   },
+   {
+    "t": "p",
+    "x": "Elle est organisée en cinq sections : 1. Munindra, 2. Trikula Nātha, 3. Sarvabuddha Mātṛ, 4. Vidyārāja, 5. Dharmapala."
+   },
+   {
+    "t": "h",
+    "x": "Préparer les offrandes"
+   },
+   {
+    "t": "p",
+    "x": "Dans toutes les sections, la manière la plus complète de disposer une puja est la suivante :"
+   },
+   {
+    "t": "p",
+    "x": "Prépare un plateau de puja avec les offrandes disposées en cercle. Au centre, avec de la poudre de sindhur ou une peinture permanente au safran, dessine une Roue du Dharma à huit rayons. Si la roue est peinte, place au centre un petit bol de sindhur. Au nord-est, place une clochette, un symbole, un tambour ou un autre symbole de la musique. Au nord, un petit bol de riz, de pain ou d'un autre aliment. Au nord-ouest, un parfum ou de l'eau parfumée. À l'ouest, une lampe à beurre ou une autre source de lumière. Au sud-ouest, de l'encens. Au sud, dans le meilleur des cas, des fleurs d'une couleur proche de celle de la divinité que l'on prie, ou toutes les fleurs de ta région que tu peux te procurer. Au sud-est, un bol d'eau à boire ; cela peut aussi être une boisson savoureuse, comme du lait parfumé à la rose ou quelque chose de semblable. À l'est, un bol d'eau pour se laver. Dispose-les exactement ainsi."
+   },
+   {
+    "t": "plate"
+   },
+   {
+    "t": "p",
+    "x": "Dans le cas intermédiaire, prends un plateau garni de bons aliments végétariens, de fruits, de noix, de riz, de bons pains et autres, avec un thé et un petit bol de sindhur."
+   },
+   {
+    "t": "p",
+    "x": "Dans le cas le plus modeste, rassemble les offrandes que tu peux, même si elles ne sont que mentalement générées."
+   },
+   {
+    "t": "h",
+    "x": "Début"
+   },
+   {
+    "t": "p",
+    "x": "Si l'on a les vœux de refuge et de Bodhicitta, il suffit de réciter :"
+   },
+   {
+    "t": "mantra",
+    "x": "NAMO TRI RATNAYA /"
+   },
+   {
+    "t": "p",
+    "x": "et"
+   },
+   {
+    "t": "mantra",
+    "x": "BODHICITTA UTPADAYAMI /"
+   },
+   {
+    "t": "p",
+    "x": "autant que possible au début. Puis procède de la manière suivante pour les prières aux divinités."
+   },
+   {
+    "t": "h",
+    "x": "Conclusion"
+   },
+   {
+    "t": "p",
+    "x": "À la fin de chaque pratique, récite les prières d'aspiration, de bon augure et de dédicace :"
+   },
+   {
+    "t": "h3",
+    "x": "Dédicace du mérite"
+   },
+   {
+    "t": "verse",
+    "x": "Par cette vertu, puissé-je rapidement\nréaliser l'état des Glorieux Vainqueurs\net puissé-je établir chaque être errant,\nsans exception, en ce même état."
+   },
+   {
+    "t": "h3",
+    "x": "Aspiration à la Bodhicitta"
+   },
+   {
+    "t": "verse",
+    "x": "Que la précieuse et suprême Bodhicitta\nnaisse là où elle n'est pas encore née,\nque là où elle est née elle ne décline pas,\nmais croisse toujours davantage."
+   },
+   {
+    "t": "h3",
+    "x": "Aspiration à la diffusion des enseignements"
+   },
+   {
+    "t": "verse",
+    "x": "Que l'enseignement du Bouddha,\nseul remède à toute souffrance\net source de tout bonheur,\ndemeure très longtemps, accompagné de soutien matériel et d'honneur."
+   },
+   {
+    "t": "h3",
+    "x": "Vers de bon augure"
+   },
+   {
+    "t": "verse",
+    "x": "Que le matin soit de bon augure,\nque la nuit soit de bon augure,\nque le midi aussi soit de bon augure,\nque tout moment, jour et nuit, soit de bon augure,\nque naisse le bon augure des Trois Joyaux !"
+   },
+   {
+    "t": "p",
+    "x": "Bénis toute la pratique avec le Cœur de l'Interdépendance :"
+   },
+   {
+    "t": "mantra",
+    "x": "OM YE DHARMA HETU PRABHAVA HETUN TESHAN TATHAGATO HYAVADAT TESHAN CA YO NIRODHA EVAM VADI MAHASHRAMANAH SVAHA /"
+   },
+   {
+    "t": "p",
+    "x": "Ainsi s'achèvent les pratiques."
+   }
+  ]
+ },
+ "plate": [
+  {
+   "id": "center",
+   "pos": "c",
+   "label": "Roue du Dharma et sindhur",
+   "desc": "Une Roue du Dharma à huit rayons tracée avec de la poudre de sindhur ou de la peinture au safran ; si elle est peinte, un petit bol de sindhur au milieu."
+  },
+  {
+   "id": "music",
+   "pos": "ne",
+   "label": "Musique",
+   "desc": "Une clochette, un tambour ou un autre symbole de la musique."
+  },
+  {
+   "id": "food",
+   "pos": "n",
+   "label": "Nourriture",
+   "desc": "Un petit bol de riz, de pain ou d'un autre aliment."
+  },
+  {
+   "id": "perfume",
+   "pos": "nw",
+   "label": "Parfum",
+   "desc": "Un parfum ou de l'eau parfumée."
+  },
+  {
+   "id": "light",
+   "pos": "w",
+   "label": "Lumière",
+   "desc": "Une lampe à beurre ou une autre source de lumière."
+  },
+  {
+   "id": "incense",
+   "pos": "sw",
+   "label": "Encens",
+   "desc": "De l'encens."
+  },
+  {
+   "id": "flowers",
+   "pos": "s",
+   "label": "Fleurs",
+   "desc": "Des fleurs, idéalement de la couleur de la divinité, ou toutes fleurs de ta région."
+  },
+  {
+   "id": "drink",
+   "pos": "se",
+   "label": "Eau à boire",
+   "desc": "De l'eau à boire, ou une boisson savoureuse comme du lait à la rose."
+  },
+  {
+   "id": "wash",
+   "pos": "e",
+   "label": "Eau pour se laver",
+   "desc": "Un bol d'eau pour se laver."
+  }
+ ]
+}

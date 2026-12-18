@@ -285,6 +285,55 @@ main { max-width: 1240px; margin: 0 auto; padding: 0 var(--pad) 64px; }
 .quiz-alts { grid-template-columns: repeat(auto-fill, minmax(180px, 220px)); }
 :lang(el) .quiz-result h2, :lang(hi) .quiz-result h2, :lang(zh) .quiz-result h2 { font-family: "Cormorant Garamond", serif; }
 
+/* ── Antes de las prácticas: prólogo, prefacio, puja ─── */
+.intro-nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin-top: 22px; }
+.intro-nav .eyebrow { width: 100%; color: var(--vk-bone-dim); }
+.intro-nav a {
+  font-family: var(--vk-font-display); font-size: 21px; color: var(--vk-gilt-soft);
+  text-decoration: none; border-bottom: 1px solid var(--vk-rule-strong); padding: 4px 0;
+}
+.intro-nav a:hover { border-color: var(--vk-gilt); }
+.page-body { max-width: 760px; margin: 0 auto; padding: 48px var(--pad) 96px; }
+.page-body h2 { margin: 10px 0 0; font-family: var(--vk-font-display); font-weight: 300; font-size: clamp(34px, 5vw, 52px); line-height: 1.05; }
+.page-text p { margin: 0 0 18px; font-size: 17px; }
+.page-text h3 { margin: 44px 0 14px; font-family: var(--vk-font-display); font-weight: 400; font-size: 28px; color: var(--vk-gilt-soft); }
+.page-text h4 { margin: 28px 0 8px; font-family: var(--vk-font-sans); font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: .28em; color: var(--vk-gilt-soft); }
+.page-text .verse {
+  margin: 4px 0 22px; padding-left: 20px; border-left: 1px solid var(--vk-gilt);
+  font-family: var(--vk-font-display); font-style: italic; font-size: 21px; line-height: 1.5; white-space: pre-line;
+}
+.page-text .mantra {
+  position: relative; margin: 8px 0 22px; padding: 18px 22px; background: var(--vk-indigo); border: 1px solid var(--vk-rule-strong);
+  font-style: italic; letter-spacing: .04em; color: var(--vk-gilt-soft);
+}
+.page-text .sign { margin-top: 32px; font-family: var(--vk-font-display); font-style: italic; font-size: 20px; white-space: pre-line; color: var(--vk-bone-dim); }
+:lang(hi) .page-text .verse, :lang(zh) .page-text .verse { font-style: normal; font-size: 18px; line-height: 1.8; }
+
+.plate { margin: 28px 0 36px; padding: 22px; border: 1px solid var(--vk-rule-strong); background: var(--vk-indigo); }
+.plate figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-bottom: 14px; }
+.pl-hint { font-size: 13px; color: var(--vk-bone-dim); }
+.plate-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.plate-svg { width: 100%; height: auto; display: block; overflow: visible; }
+.pl-rim { fill: var(--vk-midnight); stroke: var(--vk-gilt); stroke-width: 1.5; }
+.pl-rim.inner { fill: none; stroke-opacity: .35; stroke-width: 1; }
+.pl-hub { fill: var(--vk-indigo); stroke: var(--vk-rule-strong); }
+.pl-wheel circle, .pl-wheel line { fill: none; stroke: var(--vk-cinnabar); stroke-width: 3; }
+.pl-sindhur { fill: var(--vk-cinnabar); }
+.pl-item { cursor: pointer; outline: none; }
+.pl-item > circle:first-child { fill: var(--vk-indigo); stroke: var(--vk-gilt); stroke-width: 1.2; transition: fill .15s ease-out; }
+.pl-item text { fill: var(--vk-gilt-soft); font-family: var(--vk-font-mono); font-size: 17px; text-anchor: middle; }
+.pl-item:hover > circle:first-child, .pl-item:focus-visible > circle:first-child { fill: var(--vk-lapis); }
+.pl-item.on > circle:first-child { fill: var(--vk-gilt); }
+.pl-item.on text { fill: var(--vk-midnight); }
+.pl-item.center.on .pl-hub { fill: var(--vk-lapis); stroke: var(--vk-gilt); }
+.pl-dir { fill: var(--vk-bone-dim); font-family: var(--vk-font-sans); font-size: 13px; letter-spacing: .2em; text-anchor: middle; }
+.pl-legend { list-style: none; margin: 0; padding: 0; }
+.pl-legend li { display: grid; grid-template-columns: 30px 1fr; gap: 10px; padding: 8px 6px; border-bottom: 1px solid var(--vk-rule); cursor: pointer; }
+.pl-legend li.on { background: var(--vk-lapis); }
+.pl-num { font-family: var(--vk-font-mono); color: var(--vk-gilt-soft); }
+.pl-legend strong { display: block; font-weight: 400; font-size: 16px; }
+.pl-legend span:not(.pl-num) { display: block; font-size: 13px; line-height: 1.5; color: var(--vk-bone-dim); }
+
 @media (max-width: 860px) {
   .reader-body { grid-template-columns: 1fr; gap: 28px; padding-top: 20px; }
   .reader-figure { position: static; max-width: 440px; width: 100%; margin: 0 auto; }
@@ -335,5 +384,15 @@ main { max-width: 1240px; margin: 0 auto; padding: 0 var(--pad) 64px; }
   .quiz-result { grid-template-columns: 1fr; gap: 20px; }
   .quiz-result img { max-width: 360px; margin: 0 auto; display: block; padding: 6px; }
   .quiz-alts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .intro-nav a { font-size: 19px; padding: 8px 0; }
+  .page-body { padding: 24px var(--pad) calc(64px + env(safe-area-inset-bottom)); }
+  .page-text p { font-size: 16px; }
+  .page-text .verse { font-size: 19px; padding-left: 14px; }
+  .page-text .mantra { overflow-wrap: anywhere; }
+  .plate { padding: 14px; margin-left: calc(-1 * var(--pad) / 2); margin-right: calc(-1 * var(--pad) / 2); }
+  .plate-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+/* El espaciado entre letras de los rótulos rompe la escritura devanagari y apiña el chino */
+:lang(hi) .eyebrow, :lang(zh) .eyebrow, :lang(hi) .link, :lang(zh) .link, :lang(hi) .quiz-primary, :lang(zh) .quiz-primary,
+:lang(hi) .page-text h4, :lang(zh) .page-text h4, :lang(hi) #z-step, :lang(zh) #z-step { letter-spacing: .04em; font-size: 13px; }

@@ -30,6 +30,12 @@
       <span class="quiz-cta-sub" data-q="ctaSub"></span>
       <span class="quiz-cta-arrow" aria-hidden="true">→</span>
     </a>
+    <nav class="intro-nav" aria-labelledby="intro-nav-label">
+      <span class="eyebrow" id="intro-nav-label" data-i="ui.nav"></span>
+      <a href="#/prologo" data-i="ui.foreword"></a>
+      <a href="#/prefacio" data-i="ui.preface"></a>
+      <a href="#/puja" data-i="ui.puja"></a>
+    </nav>
   </div>
 </header>
 
@@ -79,6 +85,13 @@
     <span class="folio" id="z-step"></span>
   </div>
   <div class="quiz-body" id="z-body"></div>
+</div>
+
+<div class="reader page" id="page" role="dialog" aria-modal="true" aria-labelledby="p-title" hidden>
+  <div class="reader-bar">
+    <button class="link" id="p-close" type="button">← <span data-ui="back"></span></button>
+  </div>
+  <article class="page-body" id="p-body"></article>
 </div>
 
 <script src="data/base.js"></script>

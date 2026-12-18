@@ -68,10 +68,12 @@
     $('lang').value = code;
     document.querySelectorAll('[data-ui]').forEach((el) => { el.textContent = tr(`ui.${el.dataset.ui}`); });
     document.querySelectorAll('[data-q]').forEach((el) => { el.textContent = qs(el.dataset.q); });
+    document.querySelectorAll('[data-i]').forEach((el) => { el.textContent = tr(`intro.${el.dataset.i}`); });
     $('q').placeholder = tr('ui.search');
     $('q').setAttribute('aria-label', tr('ui.search'));
     renderIndex();
     if (!quiz.hidden) renderQuiz();
+    if (!page.hidden) renderPage(pageDoc);
     if (current) renderReader(current);
     else document.title = `${tr('ui.title')} ${tr('ui.titleEm')} · Vajrakula`;
   }
@@ -212,6 +214,9 @@
   }
 
   function route() {
+    const doc = PAGES[location.hash];
+    if (doc) { close(); closeQuiz(); return openPage(doc); }
+    closePage();
     if (location.hash === '#/quiz') { close(); return openQuiz(); }
     closeQuiz();
     const m = location.hash.match(/^#\/(\d{1,3})$/);
@@ -227,6 +232,7 @@
   $('r-next').addEventListener('click', () => go(current + 1));
   document.addEventListener('keydown', (e) => {
     if (!quiz.hidden) { if (e.key === 'Escape') $('z-close').click(); return; }
+    if (!page.hidden) { if (e.key === 'Escape') $('p-close').click(); return; }
     if (reader.hidden) {
       if (e.key === '/' && document.activeElement !== q) { e.preventDefault(); q.focus(); }
       return;
@@ -365,6 +371,103 @@
   $('z-close').addEventListener('click', () => {
     history.pushState('', '', location.pathname + location.search);
     closeQuiz();
+  });
+
+
+  // ── Páginas: prólogo, prefacio y cómo hacer la puja ─────
+  const PAGES = { '#/prologo': 'foreword', '#/prefacio': 'preface', '#/puja': 'puja' };
+  const page = $('page');
+  let pageDoc = null;
+  let pageScroll = 0;
+
+  // Posición de cada ofrenda en el plato (norte arriba), sobre un círculo de radio 118.
+  const POS = { c: [0, 0], n: [0, -1], ne: [0.707, -0.707], e: [1, 0], se: [0.707, 0.707],
+    s: [0, 1], sw: [-0.707, 0.707], w: [-1, 0], nw: [-0.707, -0.707] };
+
+  function plate() {
+    const items = tr('intro.plate');
+    const d = tr('intro.ui.dirs');
+    const R = 118;
+    const spokes = [...Array(8)].map((_, i) => {
+      const a = (i * Math.PI) / 4;
+      return `<line x1="${(Math.cos(a) * 12).toFixed(1)}" y1="${(Math.sin(a) * 12).toFixed(1)}" x2="${(Math.cos(a) * 44).toFixed(1)}" y2="${(Math.sin(a) * 44).toFixed(1)}"/>`;
+    }).join('');
+    const marks = items.map((it, i) => {
+      if (it.pos === 'c') return '';
+      const [x, y] = POS[it.pos].map((v) => v * R);
+      return `<g class="pl-item" data-i="${i}" tabindex="0" role="button" aria-label="${esc(it.label)}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})">
+        <circle r="27"/><text y="6">${i}</text></g>`;
+    }).join('');
+    const svg = `<svg class="plate-svg" viewBox="-215 -215 430 430" role="img" aria-labelledby="pl-cap">
+      <circle class="pl-rim" r="168"/><circle class="pl-rim inner" r="160"/>
+      <g class="pl-item center" data-i="0" tabindex="0" role="button" aria-label="${esc(items[0].label)}">
+        <circle class="pl-hub" r="50"/>
+        <g class="pl-wheel"><circle r="44"/><circle r="12"/>${spokes}</g>
+        <circle class="pl-sindhur" r="7"/>
+      </g>
+      ${marks}
+      <text class="pl-dir" y="-186">${esc(d.n)}</text><text class="pl-dir" y="200">${esc(d.s)}</text>
+      <text class="pl-dir" x="196" y="5">${esc(d.e)}</text><text class="pl-dir" x="-196" y="5">${esc(d.w)}</text>
+    </svg>`;
+    const legend = items.map((it, i) => `<li data-i="${i}"><span class="pl-num">${i === 0 ? '✦' : i}</span>
+      <div><strong>${esc(it.label)}</strong><span>${esc(it.desc)}</span></div></li>`).join('');
+    return `<figure class="plate">
+      <figcaption id="pl-cap"><span class="eyebrow">${esc(tr('intro.ui.plate'))}</span><span class="pl-hint">${esc(tr('intro.ui.plateHint'))}</span></figcaption>
+      <div class="plate-grid">${svg}<ol class="pl-legend">${legend}</ol></div>
+    </figure>`;
+  }
+
+  function renderPage(key) {
+    pageDoc = key;
+    const doc = tr(`intro.${key}`);
+    const body = doc.blocks.map((b) => {
+      const t = esc(b.x || '');
+      switch (b.t) {
+        case 'h': return `<h3>${t}</h3>`;
+        case 'h3': return `<h4>${t}</h4>`;
+        case 'verse': return `<p class="verse">${t}</p>`;
+        case 'mantra': return `<p class="mantra" lang="sa">${t}</p>`;
+        case 'sign': return `<p class="sign">${t}</p>`;
+        case 'plate': return plate();
+        default: return `<p>${t}</p>`;
+      }
+    }).join('');
+    $('p-body').innerHTML = `<header><p class="eyebrow">${esc(doc.by)}</p><h2 id="p-title">${esc(doc.title)}</h2><div class="rule"></div></header>
+      <div class="page-text">${body}</div>`;
+    document.title = `${doc.title} · ${tr('ui.title')} ${tr('ui.titleEm')}`;
+  }
+
+  function selectPlate(i) {
+    page.querySelectorAll('.pl-item, .pl-legend li').forEach((el) => el.classList.toggle('on', el.dataset.i === String(i)));
+  }
+  page.addEventListener('click', (e) => {
+    const el = e.target.closest('.pl-item, .pl-legend li');
+    if (el) selectPlate(el.dataset.i);
+  });
+  page.addEventListener('keydown', (e) => {
+    const el = e.target.closest('.pl-item');
+    if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); selectPlate(el.dataset.i); }
+  });
+
+  function openPage(key) {
+    if (page.hidden && reader.hidden && quiz.hidden) pageScroll = window.scrollY;
+    renderPage(key);
+    page.hidden = false;
+    page.scrollTop = 0;
+    document.body.classList.add('locked');
+    $('p-close').focus({ preventScroll: true });
+  }
+  function closePage() {
+    if (page.hidden) return;
+    page.hidden = true;
+    pageDoc = null;
+    document.body.classList.remove('locked');
+    window.scrollTo(0, pageScroll);
+    document.title = `${tr('ui.title')} ${tr('ui.titleEm')} · Vajrakula`;
+  }
+  $('p-close').addEventListener('click', () => {
+    history.pushState('', '', location.pathname + location.search);
+    closePage();
   });
 
   // ── Inicio ──────────────────────────────────────────────

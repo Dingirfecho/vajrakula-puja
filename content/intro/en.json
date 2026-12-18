@@ -1,0 +1,330 @@
+{
+ "ui": {
+  "nav": "Before the practices",
+  "foreword": "Foreword",
+  "preface": "Preface",
+  "puja": "How to do the puja",
+  "plate": "The puja plate",
+  "plateHint": "Tap an offering to see what it is.",
+  "center": "Center",
+  "dirs": {
+   "n": "N",
+   "s": "S",
+   "e": "E",
+   "w": "W"
+  }
+ },
+ "foreword": {
+  "title": "Foreword",
+  "by": "Lama Fede Andino",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "When Lama Sherab told me about his dream that marked the start of The 108 Prayers from the Land of Oddiyana, I was overjoyed."
+   },
+   {
+    "t": "p",
+    "x": "Not only because this is a new transmission that has arisen, but because it is a new transmission that hones in on the meta problem of transmission, which I would say that today is the main problem across Vajrayana."
+   },
+   {
+    "t": "p",
+    "x": "Let me explain it briefly: Vajrayana is the transmission of an experience of Enlightenment, that is situated in a very particular situation. The context of Vajrayana is that of persecution by the more orthodox Buddhist schools and the non-Buddhist schools, which came to overtake India at the time of Vajrayana’s rise."
+   },
+   {
+    "t": "p",
+    "x": "The transmission was, and still is, oral. The main issue of being a Kula (a tantric clan) was discovery. Therefore, all transmission was oral and deniable."
+   },
+   {
+    "t": "p",
+    "x": "Even when Vajrayana became institutionalized in places like Tibet, this generated tension; the most important instructions were always taught orally, with no written transmission."
+   },
+   {
+    "t": "p",
+    "x": "This generated an exclusion, but rather than being a product of elitism, this was the result of persecution. The really important teachings (which had the potential of persecution) were kept oral and tailored to each practitioner."
+   },
+   {
+    "t": "p",
+    "x": "These days, however, the situation is quite different. Many people are not openly persecuted or condemned because of their beliefs. And they want a more direct avenue to what they feel is a good way to practice: petitioning the deities with mantras."
+   },
+   {
+    "t": "p",
+    "x": "Our position has always been, however, that we must keep the old rules, as laid down in the tantras themselves. Why? They produce a particular type of experience, which is the main thing to transmit. Since Tantra is an experiential path, the main thing that must be transmitted is the experience of Enlightenment."
+   },
+   {
+    "t": "p",
+    "x": "How to reconcile these two positions?"
+   },
+   {
+    "t": "p",
+    "x": "This book is a way."
+   },
+   {
+    "t": "p",
+    "x": "By offering a particular way to petition, without the whole requirements, Lama Sherab has brought a way to bridge the desires and experiences."
+   },
+   {
+    "t": "p",
+    "x": "Will it be the same as doing a formal initiation and training? Of course not. As a comparison, our basic deity Path is two years of training, with multiple initiations and customized guidance, down to interpretation of particular dreams. A book cannot provide that."
+   },
+   {
+    "t": "p",
+    "x": "What it can provide is a first glimpse and a beginning contact."
+   },
+   {
+    "t": "p",
+    "x": "And in that respect, Lama Sherab’s book is unmatched. If you ever wanted to work with the Buddhas and Bodhisattvas, but you aren’t sure if you want to commit to them, this book is for you."
+   },
+   {
+    "t": "sign",
+    "x": "Lama Fede\nBuenos Aires, December 2025"
+   }
+  ]
+ },
+ "preface": {
+  "title": "Preface",
+  "by": "Lama Dorje Sherab",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "This book of prayers, practices and pujas is an Upadesha. The term Upadesha has another book’s worth of meaning that has developed over the centuries, but to keep it simple: an Upadesha is a personal instruction composed by a master for an intended audience at an intended time."
+   },
+   {
+    "t": "p",
+    "x": "Due to this, the vast majority of Upadesha over time have been secret. The intended audience has been particular to students within a Vajra Kula, a group practicing Buddhist Tantra under an authentic Guru. The intended time has been the era they live and the stage of their lives and practices through which the necessary Upadesha arises. Even Dharma Companions on the path of Sutra give various upadesha to their students that are naturally secret through the organic circumstances of close relationships."
+   },
+   {
+    "t": "p",
+    "x": "Consider this: you ask a loving parent, closest friend, or dearest mentor for their advice during a difficult and confusing crossroads of your life. They tell you something from their own journey, but they tailor it to your situation. Wisdom arises. You have a profound breakthrough and in some ways they help you to save your own life and elevate it out of the mire and darkness of ignorance. How easily do you give that experience away? Is it even possible?"
+   },
+   {
+    "t": "p",
+    "x": "You may take the essence of the advice and craft it intellectually and creatively into something marketable. Perhaps it is powerful and resonates with many people around the world. Perhaps they are genuinely helped and it forms the basis of a general popular guidance that endures. Is it still the same as that moment created between yourself and your close ally? Is it the same as that private conversation that arose through trust and vulnerability?"
+   },
+   {
+    "t": "p",
+    "x": "The only way it can come close to this experience is if it is shared in the same alembic of love and trust, when someone asks you for your advice in the same way."
+   },
+   {
+    "t": "p",
+    "x": "And yet, this teaching of 108 practices and pujas is an Upadesha. Particularly, it comes from the tradition of Pure Vision, meaning it arose in a way that isn’t karmic or intellectually constructed, but arises from the experience of the liberated teachings of the lineage of teachers that have come before us on the path of freedom."
+   },
+   {
+    "t": "p",
+    "x": "In a particular way, this arose from the teachings of Sri Guru Vimalamitra, given in the past and lost. Now, in our time, arising again to help those who live in this difficult age of magnified suffering."
+   },
+   {
+    "t": "p",
+    "x": "This is an Upadesha from the heart of the great Mahapandit Vimalamitra for everyone who lives in this time and wishes to call upon the Buddhas and Bodhisattvas, give them offerings, and request their assistance."
+   },
+   {
+    "t": "p",
+    "x": "For ordinary beings it is not possible to have a heartfelt relationship with every single sentient being in all worlds, to the degree that they can give meaningful personal advice and instruction. But Guru Vimalamitra is not an ordinary being. This incredible Mahasiddha attained the unsurpassed Rainbow Body, and is available through the five elements to give blessings to anyone who calls upon him. He arises from the result of his Vows to liberate all wanderers from suffering, and it is from that indestructible commitment that these instructions come to us."
+   },
+   {
+    "t": "p",
+    "x": "However, this is not the same as the path of Vajrayana. For those who receive empowerments from the lineage of Vimalamitra on this path, this Guru or some deity in the instructions is always inseparable from their own physical Guru. This is a different, dangerous and wonderful situation. Those with the courage to seek this path should find a qualified Guru as soon as possible and train in the way of the Three Sets of Vows."
+   },
+   {
+    "t": "p",
+    "x": "On the other hand, this book is not entirely separate from those kinds of students, as it is still a way of giving offerings and making requests to their teacher in a concise and easy to approach form of recitation and practice."
+   },
+   {
+    "t": "p",
+    "x": "For those who are new to the path and haven’t yet made a firm commitment, this is an offering from a loving Dharma Friend named Vima, directly to you, to help you with all of your difficulties and doubts in this perpetual fog of war we call Samsara."
+   },
+   {
+    "t": "p",
+    "x": "For those with one foot in the land of the Samaya and another in the land of broken hearts, you will find in this text the care of a great teacher, guiding you in how to practice, offer and pray to a myriad of compassionate beings ready to come to your aid."
+   },
+   {
+    "t": "p",
+    "x": "In this way, Guru Vimalamitra has chosen to give us a gift precious beyond words. He has fashioned for us a bridge for all sincere beings who wish to pray to the Buddhas that they might meet them along the path, right where they are."
+   },
+   {
+    "t": "p",
+    "x": "With my whole heart I aspire that anyone who even looks on the cover of this text establishes a profound and virtuous tendril with the path, and in no time at all, finds themselves in the realm of the Victorious Ones."
+   },
+   {
+    "t": "p",
+    "x": "Sarva Mangalam!"
+   },
+   {
+    "t": "sign",
+    "x": "Lama Dorje Sherab\nGresham, Oregon, December 2025"
+   }
+  ]
+ },
+ "puja": {
+  "title": "How to do the puja",
+  "by": "The 108 Practices from the Land of Oddiyana",
+  "blocks": [
+   {
+    "t": "mantra",
+    "x": "NAMO TRI RATNA YA!"
+   },
+   {
+    "t": "p",
+    "x": "For those who wish to give praise and make requests to the myriad fields of Buddhas and Bodhisattvas whose illusory Kayas continually arise to help wanderers in the triple world, this is the practice that recalls and invokes the treasury of their blessings."
+   },
+   {
+    "t": "p",
+    "x": "This is arranged in Five Sections: 1. Munindra, 2. Trikula Nātha, 3. Sarvabuddha Mātṛ, 4. Vidyārāja, 5. Dharmapala."
+   },
+   {
+    "t": "h",
+    "x": "Preparing the offerings"
+   },
+   {
+    "t": "p",
+    "x": "In all sections, the most extensive way of arranging a puja is like this:"
+   },
+   {
+    "t": "p",
+    "x": "Prepare a puja plate with the offerings placed in a circular pattern. In the center, in sindhur powder or with permanent saffron paint, draw an eight spoked Dharma Wheel. If the wheel is painted, place a small bowl of sindhur in the center. To the northeast, place a small bell, symbol, drum or other symbol of music. In the north place a small bowl of rice, bread, or another type of food. In the northwest place a perfume, or perfumed water. In the west place a butter lamp or other light source. In the southwest place incense. In the south, place flowers similar in color to the deity being petitioned in the best case, or any flowers of your region you can procure. In the southeast place a bowl of water for drinking, this can also be any nice flavored drink, such as milk flavored with rose, or similar. In the east place a bowl of water for washing. Arrange just like this."
+   },
+   {
+    "t": "plate"
+   },
+   {
+    "t": "p",
+    "x": "In the middling case, have a plate piled with fine vegetarian foods, fruits, nuts, rice, fine breads and the like, with a tea and small bowl of sindhur."
+   },
+   {
+    "t": "p",
+    "x": "In the least case, gather whatever offerings you can, even if only mentally generated."
+   },
+   {
+    "t": "h",
+    "x": "Beginning"
+   },
+   {
+    "t": "p",
+    "x": "If one has the vows of refuge and Bodhicitta simply recite:"
+   },
+   {
+    "t": "mantra",
+    "x": "NAMO TRI RATNAYA /"
+   },
+   {
+    "t": "p",
+    "x": "and"
+   },
+   {
+    "t": "mantra",
+    "x": "BODHICITTA UTPADAYAMI /"
+   },
+   {
+    "t": "p",
+    "x": "as much as possible in the beginning. Then proceed in the following way for the deity prayers."
+   },
+   {
+    "t": "h",
+    "x": "Concluding"
+   },
+   {
+    "t": "p",
+    "x": "At the end of each practice, give the prayers of aspiration, auspiciousness, and dedication:"
+   },
+   {
+    "t": "h3",
+    "x": "Dedication of Merit"
+   },
+   {
+    "t": "verse",
+    "x": "By this virtue, may I quickly,\nRealize the state of the Glorious Victors,\nAnd may I place every single wanderer,\nWithout exception, in that very state."
+   },
+   {
+    "t": "h3",
+    "x": "Aspiration for the Bodhicitta"
+   },
+   {
+    "t": "verse",
+    "x": "May precious supreme Bodhicitta,\nArise where it has not yet arisen,\nAnd where it has arisen may it not decline,\nBut increase further and further."
+   },
+   {
+    "t": "h3",
+    "x": "Aspiration for the Spread of the Teachings"
+   },
+   {
+    "t": "verse",
+    "x": "May the teaching of the Buddha,\nThe sole medicine for all suffering,\nAnd the origin of every happiness,\nRemain for a very long time, accompanied by material support and honor."
+   },
+   {
+    "t": "h3",
+    "x": "Verses of Auspiciousness"
+   },
+   {
+    "t": "verse",
+    "x": "May it be auspicious in the morning,\nMay it be auspicious at night,\nMay it be auspicious at midday too,\nMay it be auspicious at all times, day and night,\nMay the auspiciousness of the Three Jewels arise!"
+   },
+   {
+    "t": "p",
+    "x": "Bless the entire practice with the Heart of Interdependence:"
+   },
+   {
+    "t": "mantra",
+    "x": "OM YE DHARMA HETU PRABHAVA HETUN TESHAN TATHAGATO HYAVADAT TESHAN CA YO NIRODHA EVAM VADI MAHASHRAMANAH SVAHA /"
+   },
+   {
+    "t": "p",
+    "x": "This concludes the practices."
+   }
+  ]
+ },
+ "plate": [
+  {
+   "id": "center",
+   "pos": "c",
+   "label": "Dharma wheel and sindhur",
+   "desc": "An eight-spoked Dharma Wheel drawn in sindhur powder or saffron paint; if painted, a small bowl of sindhur in the middle."
+  },
+  {
+   "id": "music",
+   "pos": "ne",
+   "label": "Music",
+   "desc": "A small bell, drum or other symbol of music."
+  },
+  {
+   "id": "food",
+   "pos": "n",
+   "label": "Food",
+   "desc": "A small bowl of rice, bread or another food."
+  },
+  {
+   "id": "perfume",
+   "pos": "nw",
+   "label": "Perfume",
+   "desc": "A perfume or perfumed water."
+  },
+  {
+   "id": "light",
+   "pos": "w",
+   "label": "Light",
+   "desc": "A butter lamp or other source of light."
+  },
+  {
+   "id": "incense",
+   "pos": "sw",
+   "label": "Incense",
+   "desc": "Incense."
+  },
+  {
+   "id": "flowers",
+   "pos": "s",
+   "label": "Flowers",
+   "desc": "Flowers, ideally of the deity's color, or any flowers of your region."
+  },
+  {
+   "id": "drink",
+   "pos": "se",
+   "label": "Drinking water",
+   "desc": "Water to drink, or a fine drink such as milk with rose."
+  },
+  {
+   "id": "wash",
+   "pos": "e",
+   "label": "Washing water",
+   "desc": "A bowl of water for washing."
+  }
+ ]
+}
