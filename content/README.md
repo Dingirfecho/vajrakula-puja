@@ -6,11 +6,13 @@
 |---|---|---|
 | `number` | `7` | Orden en el libro |
 | `id` | `"007"` | Identificador fijo |
-| `slug` | `"007-avalokiteshvara-khasarpani"` | Nombre de archivo de texto e imagen, y URL en la web |
+| `slug` | `"007-avalokiteshvara-khasarpani"` | Nombre del archivo de texto y URL en la web |
 | `name` | `"Avalokiteshvara Khasarpani"` | Nombre con diacríticos, como en el libro |
 | `english` | `"Blue Throat"` o `null` | Traducción que aparece entre paréntesis en el libro |
 | `section` | `"trikula-natha"` | Una de las cinco secciones |
-| `image` | `"assets/images/originals/007-....jpg"` | Imagen de la deidad |
+| `image` | `"assets/images/originals/7.png"` | Imagen original de la deidad |
+| `imageWeb` | `"assets/images/web/7.jpg"` | Versión para pantalla (la genera el script) |
+| `imageThumb` | `"assets/images/thumbs/7.jpg"` | Miniatura (la genera el script) |
 
 ## Secciones
 

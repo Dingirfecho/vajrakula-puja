@@ -39,7 +39,9 @@
       "name": "Shakyamuni Lokendra",
       "english": "Shakyamuni Lord of the World",
       "section": "munindra",
-      "image": "assets/images/originals/001-shakyamuni-lokendra.jpg"
+      "image": "assets/images/originals/1.png",
+      "imageWeb": "assets/images/web/1.jpg",
+      "imageThumb": "assets/images/thumbs/1.jpg"
     },
     {
       "number": 2,
@@ -48,7 +50,9 @@
       "name": "Munindra Aṣṭa-Mahābodhisattva",
       "english": "Munindra with Eight Great Bodhisattvas",
       "section": "munindra",
-      "image": "assets/images/originals/002-munindra-asta-mahabodhisattva.jpg"
+      "image": "assets/images/originals/2.png",
+      "imageWeb": "assets/images/web/2.jpg",
+      "imageThumb": "assets/images/thumbs/2.jpg"
     },
     {
       "number": 3,
@@ -57,7 +61,9 @@
       "name": "Munīndra-catur-grahaiśvarya",
       "english": "Munindra Four Ways of Grasping Power",
       "section": "munindra",
-      "image": "assets/images/originals/003-munindra-catur-grahaisvarya.jpg"
+      "image": "assets/images/originals/3.png",
+      "imageWeb": "assets/images/web/3.jpg",
+      "imageThumb": "assets/images/thumbs/3.jpg"
     },
     {
       "number": 4,
@@ -66,7 +72,9 @@
       "name": "Tiṣṭhan Śākyasiṃha",
       "english": "Standing Lion of Shakyas",
       "section": "munindra",
-      "image": "assets/images/originals/004-tisthan-sakyasimha.jpg"
+      "image": "assets/images/originals/4.png",
+      "imageWeb": "assets/images/web/4.jpg",
+      "imageThumb": "assets/images/thumbs/4.jpg"
     },
     {
       "number": 5,
@@ -75,7 +83,9 @@
       "name": "Munindra Kālādhiṣṭhāna",
       "english": "Munindra Who Blesses Time",
       "section": "munindra",
-      "image": "assets/images/originals/005-munindra-kaladhisthana.jpg"
+      "image": "assets/images/originals/5.png",
+      "imageWeb": "assets/images/web/5.jpg",
+      "imageThumb": "assets/images/thumbs/5.jpg"
     },
     {
       "number": 6,
@@ -84,7 +94,9 @@
       "name": "Trikula Nātha Saṅgata",
       "english": "Three Lords of the Families Combined",
       "section": "trikula-natha",
-      "image": "assets/images/originals/006-trikula-natha-sangata.jpg"
+      "image": "assets/images/originals/6.png",
+      "imageWeb": "assets/images/web/6.jpg",
+      "imageThumb": "assets/images/thumbs/6.jpg"
     },
     {
       "number": 7,
@@ -93,7 +105,9 @@
       "name": "Avalokiteshvara Khasarpani",
       "english": null,
       "section": "trikula-natha",
-      "image": "assets/images/originals/007-avalokiteshvara-khasarpani.jpg"
+      "image": "assets/images/originals/7.png",
+      "imageWeb": "assets/images/web/7.jpg",
+      "imageThumb": "assets/images/thumbs/7.jpg"
     },
     {
       "number": 8,
@@ -102,7 +116,9 @@
       "name": "Avalokiteshvara Caturbhuja",
       "english": null,
       "section": "trikula-natha",
-      "image": "assets/images/originals/008-avalokiteshvara-caturbhuja.jpg"
+      "image": "assets/images/originals/8.png",
+      "imageWeb": "assets/images/web/8.jpg",
+      "imageThumb": "assets/images/thumbs/8.jpg"
     },
     {
       "number": 9,
@@ -111,7 +127,9 @@
       "name": "Avalokiteshvara Amoghapasa",
       "english": null,
       "section": "trikula-natha",
-      "image": "assets/images/originals/009-avalokiteshvara-amoghapasa.jpg"
+      "image": "assets/images/originals/9.png",
+      "imageWeb": "assets/images/web/9.jpg",
+      "imageThumb": "assets/images/thumbs/9.jpg"
     },
     {
       "number": 10,
@@ -120,7 +138,9 @@
       "name": "Avalokiteshvara Gīteśvara",
       "english": null,
       "section": "trikula-natha",
-      "image": "assets/images/originals/010-avalokiteshvara-gitesvara.jpg"
+      "image": "assets/images/originals/10.png",
+      "imageWeb": "assets/images/web/10.jpg",
+      "imageThumb": "assets/images/thumbs/10.jpg"
     },
     {
       "number": 11,
@@ -129,7 +149,9 @@
       "name": "Avalokiteshvara Lokanatha",
       "english": null,
       "section": "trikula-natha",
-      "image": "assets/images/originals/011-avalokiteshvara-lokanatha.jpg"
+      "image": "assets/images/originals/11.png",
+      "imageWeb": "assets/images/web/11.jpg",
+      "imageThumb": "assets/images/thumbs/11.jpg"
     },
     {
       "number": 12,
@@ -138,7 +160,9 @@
       "name": "Nīlakaṇṭha Avalokiteśvara",
       "english": "Blue Throat",
       "section": "trikula-natha",
-      "image": "assets/images/originals/012-nilakantha-avalokitesvara.jpg"
+      "image": "assets/images/originals/12.png",
+      "imageWeb": "assets/images/web/12.jpg",
+      "imageThumb": "assets/images/thumbs/12.jpg"
     },
     {
       "number": 13,
@@ -147,7 +171,9 @@
       "name": "Avalokiteśvara Hala Hala",
       "english": null,
       "section": "trikula-natha",
-      "image": "assets/images/originals/013-avalokitesvara-hala-hala.jpg"
+      "image": "assets/images/originals/13.png",
+      "imageWeb": "assets/images/web/13.jpg",
+      "imageThumb": "assets/images/thumbs/13.jpg"
     },
     {
       "number": 14,
@@ -156,7 +182,9 @@
       "name": "Avalokiteśvara Shristhikantha",
       "english": "Beautiful Throated One",
       "section": "trikula-natha",
-      "image": "assets/images/originals/014-avalokitesvara-shristhikantha.jpg"
+      "image": "assets/images/originals/14.png",
+      "imageWeb": "assets/images/web/14.jpg",
+      "imageThumb": "assets/images/thumbs/14.jpg"
     },
     {
       "number": 15,
@@ -165,7 +193,9 @@
       "name": "Avalokiteśvara Saṃsāra-vidhvamsana",
       "english": "Obliterator of Samsara",
       "section": "trikula-natha",
-      "image": "assets/images/originals/015-avalokitesvara-samsara-vidhvamsana.jpg"
+      "image": "assets/images/originals/15.png",
+      "imageWeb": "assets/images/web/15.jpg",
+      "imageThumb": "assets/images/thumbs/15.jpg"
     },
     {
       "number": 16,
@@ -174,7 +204,9 @@
       "name": "Avalokiteśvara Ratnapani",
       "english": "Jewel Holder",
       "section": "trikula-natha",
-      "image": "assets/images/originals/016-avalokitesvara-ratnapani.jpg"
+      "image": "assets/images/originals/16.png",
+      "imageWeb": "assets/images/web/16.jpg",
+      "imageThumb": "assets/images/thumbs/16.jpg"
     },
     {
       "number": 17,
@@ -183,7 +215,9 @@
       "name": "Aruṇa Manjushri",
       "english": "Red Manjushri",
       "section": "trikula-natha",
-      "image": "assets/images/originals/017-aruna-manjushri.jpg"
+      "image": "assets/images/originals/17.png",
+      "imageWeb": "assets/images/web/17.jpg",
+      "imageThumb": "assets/images/thumbs/17.jpg"
     },
     {
       "number": 18,
@@ -192,7 +226,9 @@
       "name": "Manjushri Simhanada",
       "english": "Lion’s Roar",
       "section": "trikula-natha",
-      "image": "assets/images/originals/018-manjushri-simhanada.jpg"
+      "image": "assets/images/originals/18.png",
+      "imageWeb": "assets/images/web/18.jpg",
+      "imageThumb": "assets/images/thumbs/18.jpg"
     },
     {
       "number": 19,
@@ -201,7 +237,9 @@
       "name": "Manjushri Namasamgiti",
       "english": "Chanting the Names",
       "section": "trikula-natha",
-      "image": "assets/images/originals/019-manjushri-namasamgiti.jpg"
+      "image": "assets/images/originals/19.png",
+      "imageWeb": "assets/images/web/19.jpg",
+      "imageThumb": "assets/images/thumbs/19.jpg"
     },
     {
       "number": 20,
@@ -210,7 +248,9 @@
       "name": "Manjushri Wakishvari",
       "english": "Lord of Speech",
       "section": "trikula-natha",
-      "image": "assets/images/originals/020-manjushri-wakishvari.jpg"
+      "image": "assets/images/originals/20.png",
+      "imageWeb": "assets/images/web/20.jpg",
+      "imageThumb": "assets/images/thumbs/20.jpg"
     },
     {
       "number": 21,
@@ -219,7 +259,9 @@
       "name": "Sita Manjushri",
       "english": "White Manjushri",
       "section": "trikula-natha",
-      "image": "assets/images/originals/021-sita-manjushri.jpg"
+      "image": "assets/images/originals/21.png",
+      "imageWeb": "assets/images/web/21.jpg",
+      "imageThumb": "assets/images/thumbs/21.jpg"
     },
     {
       "number": 22,
@@ -228,7 +270,9 @@
       "name": "Krodha-nṛtya Manjushri",
       "english": "Wrathful Dancing Manjushri",
       "section": "trikula-natha",
-      "image": "assets/images/originals/022-krodha-nrtya-manjushri.jpg"
+      "image": "assets/images/originals/22.png",
+      "imageWeb": "assets/images/web/22.jpg",
+      "imageThumb": "assets/images/thumbs/22.jpg"
     },
     {
       "number": 23,
@@ -237,7 +281,9 @@
       "name": "Mañjuśrī Pratyaṅgira",
       "english": "Manjushri Who Turns Back Attacks",
       "section": "trikula-natha",
-      "image": "assets/images/originals/023-manjusri-pratyangira.jpg"
+      "image": "assets/images/originals/23.png",
+      "imageWeb": "assets/images/web/23.jpg",
+      "imageThumb": "assets/images/thumbs/23.jpg"
     },
     {
       "number": 24,
@@ -246,7 +292,9 @@
       "name": "Mañjuśrī Deva-megha",
       "english": "Manjushri Cloud of Deities",
       "section": "trikula-natha",
-      "image": "assets/images/originals/024-manjusri-deva-megha.jpg"
+      "image": "assets/images/originals/24.png",
+      "imageWeb": "assets/images/web/24.jpg",
+      "imageThumb": "assets/images/thumbs/24.jpg"
     },
     {
       "number": 25,
@@ -255,7 +303,9 @@
       "name": "Mañjuśrī Vādirāja",
       "english": "Manjushri King of Speech",
       "section": "trikula-natha",
-      "image": "assets/images/originals/025-manjusri-vadiraja.jpg"
+      "image": "assets/images/originals/25.png",
+      "imageWeb": "assets/images/web/25.jpg",
+      "imageThumb": "assets/images/thumbs/25.jpg"
     },
     {
       "number": 26,
@@ -264,7 +314,9 @@
       "name": "Dharmadhatu Mañjugosha",
       "english": "Manjugosha of the Dharmadhatu",
       "section": "trikula-natha",
-      "image": "assets/images/originals/026-dharmadhatu-manjugosha.jpg"
+      "image": "assets/images/originals/26.png",
+      "imageWeb": "assets/images/web/26.jpg",
+      "imageThumb": "assets/images/thumbs/26.jpg"
     },
     {
       "number": 27,
@@ -273,7 +325,9 @@
       "name": "Kṛṣṇa Mañjuśrī",
       "english": "Black Manjushri",
       "section": "trikula-natha",
-      "image": "assets/images/originals/027-krsna-manjusri.jpg"
+      "image": "assets/images/originals/27.png",
+      "imageWeb": "assets/images/web/27.jpg",
+      "imageThumb": "assets/images/thumbs/27.jpg"
     },
     {
       "number": 28,
@@ -282,7 +336,9 @@
       "name": "Vajrapani",
       "english": null,
       "section": "trikula-natha",
-      "image": "assets/images/originals/028-vajrapani.jpg"
+      "image": "assets/images/originals/28.png",
+      "imageWeb": "assets/images/web/28.jpg",
+      "imageThumb": "assets/images/thumbs/28.jpg"
     },
     {
       "number": 29,
@@ -291,7 +347,9 @@
       "name": "Guhyapati",
       "english": null,
       "section": "trikula-natha",
-      "image": "assets/images/originals/029-guhyapati.jpg"
+      "image": "assets/images/originals/29.png",
+      "imageWeb": "assets/images/web/29.jpg",
+      "imageThumb": "assets/images/thumbs/29.jpg"
     },
     {
       "number": 30,
@@ -300,7 +358,9 @@
       "name": "Śānta-rūpa Vajrapāṇi",
       "english": "Peaceful Form Vajrapani",
       "section": "trikula-natha",
-      "image": "assets/images/originals/030-santa-rupa-vajrapani.jpg"
+      "image": "assets/images/originals/30.png",
+      "imageWeb": "assets/images/web/30.jpg",
+      "imageThumb": "assets/images/thumbs/30.jpg"
     },
     {
       "number": 31,
@@ -309,7 +369,9 @@
       "name": "Nīlāmbara-dhara Vajrapāṇi",
       "english": "Blue-clad Vajrapani",
       "section": "trikula-natha",
-      "image": "assets/images/originals/031-nilambara-dhara-vajrapani.jpg"
+      "image": "assets/images/originals/31.png",
+      "imageWeb": "assets/images/web/31.jpg",
+      "imageThumb": "assets/images/thumbs/31.jpg"
     },
     {
       "number": 32,
@@ -318,7 +380,9 @@
       "name": "Mahāsthāma-prāpta Vajrapāṇi",
       "english": "Vajrapani Arriving with Great Power",
       "section": "trikula-natha",
-      "image": "assets/images/originals/032-mahasthama-prapta-vajrapani.jpg"
+      "image": "assets/images/originals/32.png",
+      "imageWeb": "assets/images/web/32.jpg",
+      "imageThumb": "assets/images/thumbs/32.jpg"
     },
     {
       "number": 33,
@@ -327,7 +391,9 @@
       "name": "Kṣetrapāla Vajrapāṇi",
       "english": "Local Protector Vajrapani",
       "section": "trikula-natha",
-      "image": "assets/images/originals/033-ksetrapala-vajrapani.jpg"
+      "image": "assets/images/originals/33.png",
+      "imageWeb": "assets/images/web/33.jpg",
+      "imageThumb": "assets/images/thumbs/33.jpg"
     },
     {
       "number": 34,
@@ -336,7 +402,9 @@
       "name": "Acala Vajrapāṇi",
       "english": "Achala and Vajrapani Combined",
       "section": "trikula-natha",
-      "image": "assets/images/originals/034-acala-vajrapani.jpg"
+      "image": "assets/images/originals/34.png",
+      "imageWeb": "assets/images/web/34.jpg",
+      "imageThumb": "assets/images/thumbs/34.jpg"
     },
     {
       "number": 35,
@@ -345,7 +413,9 @@
       "name": "Vajrapāṇi Hūṃkara",
       "english": "Vajrapani Sounding HUM",
       "section": "trikula-natha",
-      "image": "assets/images/originals/035-vajrapani-humkara.jpg"
+      "image": "assets/images/originals/35.png",
+      "imageWeb": "assets/images/web/35.jpg",
+      "imageThumb": "assets/images/thumbs/35.jpg"
     },
     {
       "number": 36,
@@ -354,7 +424,9 @@
       "name": "Trailokyavijaya Vajrapāṇi",
       "english": "Vajrapani Victor Over the Worlds",
       "section": "trikula-natha",
-      "image": "assets/images/originals/036-trailokyavijaya-vajrapani.jpg"
+      "image": "assets/images/originals/36.png",
+      "imageWeb": "assets/images/web/36.jpg",
+      "imageThumb": "assets/images/thumbs/36.jpg"
     },
     {
       "number": 37,
@@ -363,7 +435,9 @@
       "name": "Gandhapa Vajrapāṇi",
       "english": "Gandha Club Vajrapani",
       "section": "trikula-natha",
-      "image": "assets/images/originals/037-gandhapa-vajrapani.jpg"
+      "image": "assets/images/originals/37.png",
+      "imageWeb": "assets/images/web/37.jpg",
+      "imageThumb": "assets/images/thumbs/37.jpg"
     },
     {
       "number": 38,
@@ -372,7 +446,9 @@
       "name": "Sridevi Prajnaparamita",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/038-sridevi-prajnaparamita.jpg"
+      "image": "assets/images/originals/38.png",
+      "imageWeb": "assets/images/web/38.jpg",
+      "imageThumb": "assets/images/thumbs/38.jpg"
     },
     {
       "number": 39,
@@ -381,7 +457,9 @@
       "name": "Arya Tara",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/039-arya-tara.jpg"
+      "image": "assets/images/originals/39.png",
+      "imageWeb": "assets/images/web/39.jpg",
+      "imageThumb": "assets/images/thumbs/39.jpg"
     },
     {
       "number": 40,
@@ -390,7 +468,9 @@
       "name": "Sita Tara",
       "english": "white Tara",
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/040-sita-tara.jpg"
+      "image": "assets/images/originals/40.png",
+      "imageWeb": "assets/images/web/40.jpg",
+      "imageThumb": "assets/images/thumbs/40.jpg"
     },
     {
       "number": 41,
@@ -399,7 +479,9 @@
       "name": "Aṣṭa-mahābhaya-trāṇa Tārā",
       "english": "Tara Dispelling the Eight Great Fears",
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/041-asta-mahabhaya-trana-tara.jpg"
+      "image": "assets/images/originals/41.png",
+      "imageWeb": "assets/images/web/41.jpg",
+      "imageThumb": "assets/images/thumbs/41.jpg"
     },
     {
       "number": 42,
@@ -408,7 +490,9 @@
       "name": "Ārya-ekaviṃśati Tārā",
       "english": "21 Taras",
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/042-arya-ekavimsati-tara.jpg"
+      "image": "assets/images/originals/42.png",
+      "imageWeb": "assets/images/web/42.jpg",
+      "imageThumb": "assets/images/thumbs/42.jpg"
     },
     {
       "number": 43,
@@ -417,7 +501,9 @@
       "name": "Rakta Tārā",
       "english": "Red Tara",
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/043-rakta-tara.jpg"
+      "image": "assets/images/originals/43.png",
+      "imageWeb": "assets/images/web/43.jpg",
+      "imageThumb": "assets/images/thumbs/43.jpg"
     },
     {
       "number": 44,
@@ -426,7 +512,9 @@
       "name": "Kṛṣṇa-Tārā",
       "english": "Black Tara",
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/044-krsna-tara.jpg"
+      "image": "assets/images/originals/44.png",
+      "imageWeb": "assets/images/web/44.jpg",
+      "imageThumb": "assets/images/thumbs/44.jpg"
     },
     {
       "number": 45,
@@ -435,7 +523,9 @@
       "name": "Sarasvati",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/045-sarasvati.jpg"
+      "image": "assets/images/originals/45.png",
+      "imageWeb": "assets/images/web/45.jpg",
+      "imageThumb": "assets/images/thumbs/45.jpg"
     },
     {
       "number": 46,
@@ -444,7 +534,9 @@
       "name": "Rakta-Nṛtyā Sarasvatī",
       "english": "Dancing Red Sarasvati",
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/046-rakta-nrtya-sarasvati.jpg"
+      "image": "assets/images/originals/46.png",
+      "imageWeb": "assets/images/web/46.jpg",
+      "imageThumb": "assets/images/thumbs/46.jpg"
     },
     {
       "number": 47,
@@ -453,7 +545,9 @@
       "name": "Pita Sarasvatī",
       "english": "Golden Sarasvati",
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/047-pita-sarasvati.jpg"
+      "image": "assets/images/originals/47.png",
+      "imageWeb": "assets/images/web/47.jpg",
+      "imageThumb": "assets/images/thumbs/47.jpg"
     },
     {
       "number": 48,
@@ -462,7 +556,9 @@
       "name": "Vasudhāra",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/048-vasudhara.jpg"
+      "image": "assets/images/originals/48.png",
+      "imageWeb": "assets/images/web/48.jpg",
+      "imageThumb": "assets/images/thumbs/48.jpg"
     },
     {
       "number": 49,
@@ -471,7 +567,9 @@
       "name": "Haritā-Vasudhārā",
       "english": "Green Vasudhara",
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/049-harita-vasudhara.jpg"
+      "image": "assets/images/originals/49.png",
+      "imageWeb": "assets/images/web/49.jpg",
+      "imageThumb": "assets/images/thumbs/49.jpg"
     },
     {
       "number": 50,
@@ -480,7 +578,9 @@
       "name": "Kṛṣṇa-Vasudhāra",
       "english": "Black Vasudhara",
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/050-krsna-vasudhara.jpg"
+      "image": "assets/images/originals/50.png",
+      "imageWeb": "assets/images/web/50.jpg",
+      "imageThumb": "assets/images/thumbs/50.jpg"
     },
     {
       "number": 51,
@@ -489,7 +589,9 @@
       "name": "Māricī",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/051-marici.jpg"
+      "image": "assets/images/originals/51.png",
+      "imageWeb": "assets/images/web/51.jpg",
+      "imageThumb": "assets/images/thumbs/51.jpg"
     },
     {
       "number": 52,
@@ -498,7 +600,9 @@
       "name": "Krodha Māricī",
       "english": "Wrathful Marici",
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/052-krodha-marici.jpg"
+      "image": "assets/images/originals/52.png",
+      "imageWeb": "assets/images/web/52.jpg",
+      "imageThumb": "assets/images/thumbs/52.jpg"
     },
     {
       "number": 53,
@@ -507,7 +611,9 @@
       "name": "Parnashavari",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/053-parnashavari.jpg"
+      "image": "assets/images/originals/53.png",
+      "imageWeb": "assets/images/web/53.jpg",
+      "imageThumb": "assets/images/thumbs/53.jpg"
     },
     {
       "number": 54,
@@ -516,7 +622,9 @@
       "name": "Rakta Parnashavari",
       "english": "Red Parnashvari",
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/054-rakta-parnashavari.jpg"
+      "image": "assets/images/originals/54.png",
+      "imageWeb": "assets/images/web/54.jpg",
+      "imageThumb": "assets/images/thumbs/54.jpg"
     },
     {
       "number": 55,
@@ -525,7 +633,9 @@
       "name": "Uṣṇīṣavijayā",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/055-usnisavijaya.jpg"
+      "image": "assets/images/originals/55.png",
+      "imageWeb": "assets/images/web/55.jpg",
+      "imageThumb": "assets/images/thumbs/55.jpg"
     },
     {
       "number": 56,
@@ -534,7 +644,9 @@
       "name": "Sitatapatra",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/056-sitatapatra.jpg"
+      "image": "assets/images/originals/56.png",
+      "imageWeb": "assets/images/web/56.jpg",
+      "imageThumb": "assets/images/thumbs/56.jpg"
     },
     {
       "number": 57,
@@ -543,7 +655,9 @@
       "name": "Grahamātṛkā",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/057-grahamatrka.jpg"
+      "image": "assets/images/originals/57.png",
+      "imageWeb": "assets/images/web/57.jpg",
+      "imageThumb": "assets/images/thumbs/57.jpg"
     },
     {
       "number": 58,
@@ -552,7 +666,9 @@
       "name": "Mahāpratisarā",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/058-mahapratisara.jpg"
+      "image": "assets/images/originals/58.png",
+      "imageWeb": "assets/images/web/58.jpg",
+      "imageThumb": "assets/images/thumbs/58.jpg"
     },
     {
       "number": 59,
@@ -561,7 +677,9 @@
       "name": "Mahāsāhasrapramardinī",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/059-mahasahasrapramardini.jpg"
+      "image": "assets/images/originals/59.png",
+      "imageWeb": "assets/images/web/59.jpg",
+      "imageThumb": "assets/images/thumbs/59.jpg"
     },
     {
       "number": 60,
@@ -570,7 +688,9 @@
       "name": "Mahāmāyūrī",
       "english": "Great Peacock Lady",
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/060-mahamayuri.jpg"
+      "image": "assets/images/originals/60.png",
+      "imageWeb": "assets/images/web/60.jpg",
+      "imageThumb": "assets/images/thumbs/60.jpg"
     },
     {
       "number": 61,
@@ -579,7 +699,9 @@
       "name": "Mahāśītavatī",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/061-mahasitavati.jpg"
+      "image": "assets/images/originals/61.png",
+      "imageWeb": "assets/images/web/61.jpg",
+      "imageThumb": "assets/images/thumbs/61.jpg"
     },
     {
       "number": 62,
@@ -588,7 +710,9 @@
       "name": "Mahāmantrānusāriṇī",
       "english": null,
       "section": "sarvabuddha-matr",
-      "image": "assets/images/originals/062-mahamantranusarini.jpg"
+      "image": "assets/images/originals/62.png",
+      "imageWeb": "assets/images/web/62.jpg",
+      "imageThumb": "assets/images/thumbs/62.jpg"
     },
     {
       "number": 63,
@@ -597,7 +721,9 @@
       "name": "Ratnasambhava",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/063-ratnasambhava.jpg"
+      "image": "assets/images/originals/63.png",
+      "imageWeb": "assets/images/web/63.jpg",
+      "imageThumb": "assets/images/thumbs/63.jpg"
     },
     {
       "number": 64,
@@ -606,7 +732,9 @@
       "name": "Amitabha",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/064-amitabha.jpg"
+      "image": "assets/images/originals/64.png",
+      "imageWeb": "assets/images/web/64.jpg",
+      "imageThumb": "assets/images/thumbs/64.jpg"
     },
     {
       "number": 65,
@@ -615,7 +743,9 @@
       "name": "Amoghasiddhi",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/065-amoghasiddhi.jpg"
+      "image": "assets/images/originals/65.png",
+      "imageWeb": "assets/images/web/65.jpg",
+      "imageThumb": "assets/images/thumbs/65.jpg"
     },
     {
       "number": 66,
@@ -624,7 +754,9 @@
       "name": "Vairochana",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/066-vairochana.jpg"
+      "image": "assets/images/originals/66.png",
+      "imageWeb": "assets/images/web/66.jpg",
+      "imageThumb": "assets/images/thumbs/66.jpg"
     },
     {
       "number": 67,
@@ -633,7 +765,9 @@
       "name": "Akshobhya",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/067-akshobhya.jpg"
+      "image": "assets/images/originals/67.png",
+      "imageWeb": "assets/images/web/67.jpg",
+      "imageThumb": "assets/images/thumbs/67.jpg"
     },
     {
       "number": 68,
@@ -642,7 +776,9 @@
       "name": "Ashta Bodhisattva Mandala",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/068-ashta-bodhisattva-mandala.jpg"
+      "image": "assets/images/originals/68.png",
+      "imageWeb": "assets/images/web/68.jpg",
+      "imageThumb": "assets/images/thumbs/68.jpg"
     },
     {
       "number": 69,
@@ -651,7 +787,9 @@
       "name": "Ṣoḍaśa-mahāśrāvaka-maṇḍala",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/069-sodasa-mahasravaka-mandala.jpg"
+      "image": "assets/images/originals/69.png",
+      "imageWeb": "assets/images/web/69.jpg",
+      "imageThumb": "assets/images/thumbs/69.jpg"
     },
     {
       "number": 70,
@@ -660,7 +798,9 @@
       "name": "Nāgārjuna",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/070-nagarjuna.jpg"
+      "image": "assets/images/originals/70.png",
+      "imageWeb": "assets/images/web/70.jpg",
+      "imageThumb": "assets/images/thumbs/70.jpg"
     },
     {
       "number": 71,
@@ -669,7 +809,9 @@
       "name": "Āryadeva",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/071-aryadeva.jpg"
+      "image": "assets/images/originals/71.png",
+      "imageWeb": "assets/images/web/71.jpg",
+      "imageThumb": "assets/images/thumbs/71.jpg"
     },
     {
       "number": 72,
@@ -678,7 +820,9 @@
       "name": "Buddhapālita",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/072-buddhapalita.jpg"
+      "image": "assets/images/originals/72.png",
+      "imageWeb": "assets/images/web/72.jpg",
+      "imageThumb": "assets/images/thumbs/72.jpg"
     },
     {
       "number": 73,
@@ -687,7 +831,9 @@
       "name": "Bhāvaviveka",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/073-bhavaviveka.jpg"
+      "image": "assets/images/originals/73.png",
+      "imageWeb": "assets/images/web/73.jpg",
+      "imageThumb": "assets/images/thumbs/73.jpg"
     },
     {
       "number": 74,
@@ -696,7 +842,9 @@
       "name": "Chandrakīrti",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/074-chandrakirti.jpg"
+      "image": "assets/images/originals/74.png",
+      "imageWeb": "assets/images/web/74.jpg",
+      "imageThumb": "assets/images/thumbs/74.jpg"
     },
     {
       "number": 75,
@@ -705,7 +853,9 @@
       "name": "Śāntideva",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/075-santideva.jpg"
+      "image": "assets/images/originals/75.png",
+      "imageWeb": "assets/images/web/75.jpg",
+      "imageThumb": "assets/images/thumbs/75.jpg"
     },
     {
       "number": 76,
@@ -714,7 +864,9 @@
       "name": "Śāntarakṣita",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/076-santaraksita.jpg"
+      "image": "assets/images/originals/76.png",
+      "imageWeb": "assets/images/web/76.jpg",
+      "imageThumb": "assets/images/thumbs/76.jpg"
     },
     {
       "number": 77,
@@ -723,7 +875,9 @@
       "name": "Kamalaśīla",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/077-kamalasila.jpg"
+      "image": "assets/images/originals/77.png",
+      "imageWeb": "assets/images/web/77.jpg",
+      "imageThumb": "assets/images/thumbs/77.jpg"
     },
     {
       "number": 78,
@@ -732,7 +886,9 @@
       "name": "Asaṅga",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/078-asanga.jpg"
+      "image": "assets/images/originals/78.png",
+      "imageWeb": "assets/images/web/78.jpg",
+      "imageThumb": "assets/images/thumbs/78.jpg"
     },
     {
       "number": 79,
@@ -741,7 +897,9 @@
       "name": "Vasubandhu",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/079-vasubandhu.jpg"
+      "image": "assets/images/originals/79.png",
+      "imageWeb": "assets/images/web/79.jpg",
+      "imageThumb": "assets/images/thumbs/79.jpg"
     },
     {
       "number": 80,
@@ -750,7 +908,9 @@
       "name": "Dignāga",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/080-dignaga.jpg"
+      "image": "assets/images/originals/80.png",
+      "imageWeb": "assets/images/web/80.jpg",
+      "imageThumb": "assets/images/thumbs/80.jpg"
     },
     {
       "number": 81,
@@ -759,7 +919,9 @@
       "name": "Dharmakīrti",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/081-dharmakirti.jpg"
+      "image": "assets/images/originals/81.png",
+      "imageWeb": "assets/images/web/81.jpg",
+      "imageThumb": "assets/images/thumbs/81.jpg"
     },
     {
       "number": 82,
@@ -768,7 +930,9 @@
       "name": "Ārya Vimuktisena",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/082-arya-vimuktisena.jpg"
+      "image": "assets/images/originals/82.png",
+      "imageWeb": "assets/images/web/82.jpg",
+      "imageThumb": "assets/images/thumbs/82.jpg"
     },
     {
       "number": 83,
@@ -777,7 +941,9 @@
       "name": "Haribhadra",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/083-haribhadra.jpg"
+      "image": "assets/images/originals/83.png",
+      "imageWeb": "assets/images/web/83.jpg",
+      "imageThumb": "assets/images/thumbs/83.jpg"
     },
     {
       "number": 84,
@@ -786,7 +952,9 @@
       "name": "Guṇaprabha",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/084-gunaprabha.jpg"
+      "image": "assets/images/originals/84.png",
+      "imageWeb": "assets/images/web/84.jpg",
+      "imageThumb": "assets/images/thumbs/84.jpg"
     },
     {
       "number": 85,
@@ -795,7 +963,9 @@
       "name": "Śākyaprabha",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/085-sakyaprabha.jpg"
+      "image": "assets/images/originals/85.png",
+      "imageWeb": "assets/images/web/85.jpg",
+      "imageThumb": "assets/images/thumbs/85.jpg"
     },
     {
       "number": 86,
@@ -804,7 +974,9 @@
       "name": "Atiśa Dīpaṃkara",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/086-atisa-dipamkara.jpg"
+      "image": "assets/images/originals/86.png",
+      "imageWeb": "assets/images/web/86.jpg",
+      "imageThumb": "assets/images/thumbs/86.jpg"
     },
     {
       "number": 87,
@@ -813,7 +985,9 @@
       "name": "Padmasambhava",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/087-padmasambhava.jpg"
+      "image": "assets/images/originals/87.png",
+      "imageWeb": "assets/images/web/87.jpg",
+      "imageThumb": "assets/images/thumbs/87.jpg"
     },
     {
       "number": 88,
@@ -822,7 +996,9 @@
       "name": "Vimalamitra",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/088-vimalamitra.jpg"
+      "image": "assets/images/originals/88.png",
+      "imageWeb": "assets/images/web/88.jpg",
+      "imageThumb": "assets/images/thumbs/88.jpg"
     },
     {
       "number": 89,
@@ -831,7 +1007,9 @@
       "name": "Hūṃkāra",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/089-humkara.jpg"
+      "image": "assets/images/originals/89.png",
+      "imageWeb": "assets/images/web/89.jpg",
+      "imageThumb": "assets/images/thumbs/89.jpg"
     },
     {
       "number": 90,
@@ -840,7 +1018,9 @@
       "name": "Mañjuśrīmitra",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/090-manjusrimitra.jpg"
+      "image": "assets/images/originals/90.png",
+      "imageWeb": "assets/images/web/90.jpg",
+      "imageThumb": "assets/images/thumbs/90.jpg"
     },
     {
       "number": 91,
@@ -849,7 +1029,9 @@
       "name": "Nāgārjuna",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/091-nagarjuna.jpg"
+      "image": "assets/images/originals/91.png",
+      "imageWeb": "assets/images/web/91.jpg",
+      "imageThumb": "assets/images/thumbs/91.jpg"
     },
     {
       "number": 92,
@@ -858,7 +1040,9 @@
       "name": "Prabhahasti",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/092-prabhahasti.jpg"
+      "image": "assets/images/originals/92.png",
+      "imageWeb": "assets/images/web/92.jpg",
+      "imageThumb": "assets/images/thumbs/92.jpg"
     },
     {
       "number": 93,
@@ -867,7 +1051,9 @@
       "name": "Dhanasaṃskṛta",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/093-dhanasamskrta.jpg"
+      "image": "assets/images/originals/93.png",
+      "imageWeb": "assets/images/web/93.jpg",
+      "imageThumb": "assets/images/thumbs/93.jpg"
     },
     {
       "number": 94,
@@ -876,7 +1062,9 @@
       "name": "Rambuguhya",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/094-rambuguhya.jpg"
+      "image": "assets/images/originals/94.png",
+      "imageWeb": "assets/images/web/94.jpg",
+      "imageThumb": "assets/images/thumbs/94.jpg"
     },
     {
       "number": 95,
@@ -885,7 +1073,9 @@
       "name": "Śāntigarbha",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/095-santigarbha.jpg"
+      "image": "assets/images/originals/95.png",
+      "imageWeb": "assets/images/web/95.jpg",
+      "imageThumb": "assets/images/thumbs/95.jpg"
     },
     {
       "number": 96,
@@ -894,7 +1084,9 @@
       "name": "Prahevajra",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/096-prahevajra.jpg"
+      "image": "assets/images/originals/96.png",
+      "imageWeb": "assets/images/web/96.jpg",
+      "imageThumb": "assets/images/thumbs/96.jpg"
     },
     {
       "number": 97,
@@ -903,7 +1095,9 @@
       "name": "Śrī Siṃha",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/097-sri-simha.jpg"
+      "image": "assets/images/originals/97.png",
+      "imageWeb": "assets/images/web/97.jpg",
+      "imageThumb": "assets/images/thumbs/97.jpg"
     },
     {
       "number": 98,
@@ -912,7 +1106,9 @@
       "name": "Jñānasūtra",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/098-jnanasutra.jpg"
+      "image": "assets/images/originals/98.png",
+      "imageWeb": "assets/images/web/98.jpg",
+      "imageThumb": "assets/images/thumbs/98.jpg"
     },
     {
       "number": 99,
@@ -921,7 +1117,9 @@
       "name": "Saraha",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/099-saraha.jpg"
+      "image": "assets/images/originals/99.png",
+      "imageWeb": "assets/images/web/99.jpg",
+      "imageThumb": "assets/images/thumbs/99.jpg"
     },
     {
       "number": 100,
@@ -930,7 +1128,9 @@
       "name": "Virūpa",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/100-virupa.jpg"
+      "image": "assets/images/originals/100.png",
+      "imageWeb": "assets/images/web/100.jpg",
+      "imageThumb": "assets/images/thumbs/100.jpg"
     },
     {
       "number": 101,
@@ -939,7 +1139,9 @@
       "name": "Nāropa",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/101-naropa.jpg"
+      "image": "assets/images/originals/101.png",
+      "imageWeb": "assets/images/web/101.jpg",
+      "imageThumb": "assets/images/thumbs/101.jpg"
     },
     {
       "number": 102,
@@ -948,7 +1150,9 @@
       "name": "Śrī Parampita",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/102-sri-parampita.jpg"
+      "image": "assets/images/originals/102.png",
+      "imageWeb": "assets/images/web/102.jpg",
+      "imageThumb": "assets/images/thumbs/102.jpg"
     },
     {
       "number": 103,
@@ -957,7 +1161,9 @@
       "name": "Machig Labdrön",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/103-machig-labdron.jpg"
+      "image": "assets/images/originals/103.png",
+      "imageWeb": "assets/images/web/103.jpg",
+      "imageThumb": "assets/images/thumbs/103.jpg"
     },
     {
       "number": 104,
@@ -966,7 +1172,9 @@
       "name": "Kālacakrapāda the Elder",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/104-kalacakrapada-the-elder.jpg"
+      "image": "assets/images/originals/104.png",
+      "imageWeb": "assets/images/web/104.jpg",
+      "imageThumb": "assets/images/thumbs/104.jpg"
     },
     {
       "number": 105,
@@ -975,7 +1183,9 @@
       "name": "Maitrīpa",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/105-maitripa.jpg"
+      "image": "assets/images/originals/105.png",
+      "imageWeb": "assets/images/web/105.jpg",
+      "imageThumb": "assets/images/thumbs/105.jpg"
     },
     {
       "number": 106,
@@ -984,7 +1194,9 @@
       "name": "Mitrayogin",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/106-mitrayogin.jpg"
+      "image": "assets/images/originals/106.png",
+      "imageWeb": "assets/images/web/106.jpg",
+      "imageThumb": "assets/images/thumbs/106.jpg"
     },
     {
       "number": 107,
@@ -993,7 +1205,9 @@
       "name": "Ra Lotsawa",
       "english": null,
       "section": "vidyaraja",
-      "image": "assets/images/originals/107-ra-lotsawa.jpg"
+      "image": "assets/images/originals/107.png",
+      "imageWeb": "assets/images/web/107.jpg",
+      "imageThumb": "assets/images/thumbs/107.jpg"
     },
     {
       "number": 108,
@@ -1002,7 +1216,9 @@
       "name": "Kalarupa Maharishi",
       "english": null,
       "section": "dharmapala",
-      "image": "assets/images/originals/108-kalarupa-maharishi.jpg"
+      "image": "assets/images/originals/108.png",
+      "imageWeb": "assets/images/web/108.jpg",
+      "imageThumb": "assets/images/thumbs/108.jpg"
     }
   ]
 }

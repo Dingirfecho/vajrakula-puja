@@ -2,16 +2,16 @@
 
 ## optimize-images.sh
 
-Achica las imágenes antes de subirlas y genera las versiones para pantalla y las miniaturas.
+Achica las imágenes (`1.png` … `108.png`) y genera las versiones para pantalla y las miniaturas. Los nombres no cambian.
 
 Necesita ImageMagick (`brew install imagemagick` en Mac). Si no está, en Mac usa `sips`, que ya viene instalado.
 
 ```bash
-# 1. Antes de subir: achica tus originales a 2400 px y los copia a assets/images/originals/
+# 1. Antes de subir: achica tus PNG a 2400 px y los copia a assets/images/originals/
 ./scripts/optimize-images.sh prepare ~/Desktop/imagenes-pujas
 
-# 2. Genera assets/images/web (1200 px) y assets/images/thumbs (400 px)
+# 2. Genera assets/images/web/N.jpg (1200 px) y assets/images/thumbs/N.jpg (400 px)
 ./scripts/optimize-images.sh derive
 ```
 
-Las imágenes tienen que estar ya renombradas según `assets/images/IMAGENES.md`.
+Si los PNG siguen pesando más de 25 MB cada uno después del paso 1, avisá: conviene pasarlos a JPG.

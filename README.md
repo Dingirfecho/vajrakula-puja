@@ -21,8 +21,8 @@ vajrakula-puja/
 │   └── book/                Notas sobre el libro fuente (el PDF no se sube)
 ├── assets/
 │   └── images/
-│       ├── IMAGENES.md      Nombre que lleva cada una de las 108 imágenes
-│       ├── originals/       Imágenes ya comprimidas para el repo (ver abajo)
+│       ├── IMAGENES.md      Qué práctica es cada número (1.png a 108.png)
+│       ├── originals/       1.png … 108.png (ver abajo)
 │       ├── web/             Versión para pantalla, generada por script
 │       └── thumbs/          Miniaturas, generadas por script
 ├── apps/
@@ -38,8 +38,8 @@ vajrakula-puja/
 GitHub no acepta archivos de más de 100 MB, y desde la web solo deja subir hasta 25 MB por archivo y 100 archivos por vez. Por eso:
 
 1. Guardá las imágenes en máxima resolución fuera del repo (Drive, disco).
-2. Renombralas según [`assets/images/IMAGENES.md`](assets/images/IMAGENES.md), por ejemplo `001-shakyamuni-lokendra.jpg`.
-3. Achicalas antes de subir: lado mayor de 2400 px, JPEG calidad 85. Así cada una queda en torno a 0,5 a 1,5 MB. El script `scripts/optimize-images.sh` lo hace solo (ver [`scripts/README.md`](scripts/README.md)).
+2. Cada imagen se llama con el número de su práctica: `1.png` a `108.png`. [`assets/images/IMAGENES.md`](assets/images/IMAGENES.md) dice qué práctica es cada número.
+3. Si pesan demasiado, achicalas antes de subir a 2400 px de lado mayor. El script `scripts/optimize-images.sh` lo hace solo y mantiene los nombres (ver [`scripts/README.md`](scripts/README.md)).
 4. Subilas a `assets/images/originals/` en dos tandas (1 a 54 y 55 a 108) desde **Add file → Upload files**.
 
 ## Nota
