@@ -27,6 +27,14 @@
     return v == null || v === '' ? get(I18N.en) : v;
   };
 
+  // Textos del quiz (content/quiz.json), con el inglés como respaldo.
+  const QUIZ = window.PUJAS_QUIZ;
+  const qs = (path) => {
+    const get = (obj) => path.split('.').reduce((o, k) => (o == null ? o : o[k]), obj);
+    const v = get(QUIZ.strings[lang]);
+    return v == null || v === '' ? get(QUIZ.strings.en) : v;
+  };
+
   // ── Carga de idiomas ────────────────────────────────────
   function loadScript(code) {
     return new Promise((ok, fail) => {
@@ -59,9 +67,11 @@
     document.documentElement.lang = code;
     $('lang').value = code;
     document.querySelectorAll('[data-ui]').forEach((el) => { el.textContent = tr(`ui.${el.dataset.ui}`); });
+    document.querySelectorAll('[data-q]').forEach((el) => { el.textContent = qs(el.dataset.q); });
     $('q').placeholder = tr('ui.search');
     $('q').setAttribute('aria-label', tr('ui.search'));
     renderIndex();
+    if (!quiz.hidden) renderQuiz();
     if (current) renderReader(current);
     else document.title = `${tr('ui.title')} ${tr('ui.titleEm')} · Vajrakula`;
   }
@@ -202,6 +212,8 @@
   }
 
   function route() {
+    if (location.hash === '#/quiz') { close(); return openQuiz(); }
+    closeQuiz();
     const m = location.hash.match(/^#\/(\d{1,3})$/);
     if (m) open(+m[1]); else close();
   }
@@ -214,6 +226,7 @@
   $('r-prev').addEventListener('click', () => go(current - 1));
   $('r-next').addEventListener('click', () => go(current + 1));
   document.addEventListener('keydown', (e) => {
+    if (!quiz.hidden) { if (e.key === 'Escape') $('z-close').click(); return; }
     if (reader.hidden) {
       if (e.key === '/' && document.activeElement !== q) { e.preventDefault(); q.focus(); }
       return;
@@ -238,6 +251,121 @@
     }
     touch = null;
   }, { passive: true });
+
+
+  // ── Quiz: ¿qué práctica necesito? ───────────────────────
+  // Tres preguntas: la necesidad (elige la lista de prácticas), el tono
+  // (pacífico o colérico) y para quién es. Cada respuesta suma puntos.
+  const quiz = $('quiz');
+  const zBody = $('z-body');
+  let qState = { step: 0, area: null, tone: null, who: null };
+  let quizScroll = 0;
+
+  function purpose(n) {
+    const t = I18N[lang] && I18N[lang].practices && I18N[lang].practices[n];
+    return ((t && t[0]) || I18N.en.practices[n][0]).replace(/[:：]\s*$/, '.');
+  }
+
+  function recommend() {
+    const area = QUIZ.areas.find((a) => a.id === qState.area);
+    const W = new Set(QUIZ.wrathful), S = new Set(QUIZ.semiWrathful);
+    return area.practices.map((n, i) => {
+      let s = Math.max(10 - i, 3);
+      if (qState.tone === 'wrathful') s += W.has(n) ? 6 : S.has(n) ? 3 : 0;
+      if (qState.tone === 'peaceful') s += W.has(n) ? -5 : S.has(n) ? -1 : 2;
+      if (qState.who === 'other' && QUIZ.forOther.includes(n)) s += 2;
+      if (qState.who === 'place' && QUIZ.forPlace.includes(n)) s += 2.5;
+      return { n, s };
+    }).sort((a, b) => b.s - a.s).slice(0, 3).map((x) => x.n);
+  }
+
+  function options(name, list) {
+    return `<div class="quiz-options${list.length > 4 ? ' many' : ''}">${list.map(([id, label]) =>
+      `<button class="quiz-opt" type="button" data-${name}="${id}">${esc(label)}</button>`).join('')}</div>`;
+  }
+
+  function renderQuiz() {
+    const st = qState.step;
+    $('z-step').textContent = st >= 1 && st <= 3 ? qs('step').replace('{n}', st) : '';
+    const backBtn = st >= 1 ? `<button class="link quiz-back" type="button" id="z-back">← ${esc(qs('back'))}</button>` : '';
+    let html = '';
+    if (st === 0) {
+      html = `<p class="eyebrow">Vajrakula</p><h2 id="z-title">${esc(qs('title'))}</h2>
+        <div class="rule"></div><p class="quiz-intro">${esc(qs('intro'))}</p>
+        <button class="quiz-primary" type="button" id="z-start">${esc(qs('start'))} →</button>
+        <p class="quiz-note">${esc(qs('note'))}</p>`;
+    } else if (st === 1) {
+      html = `<h2 id="z-title">${esc(qs('q1'))}</h2><div class="rule"></div>
+        ${options('area', QUIZ.areas.map((a) => [a.id, qs(`a.${a.id}`)]))}${backBtn}`;
+    } else if (st === 2) {
+      html = `<h2 id="z-title">${esc(qs('q2'))}</h2><div class="rule"></div>
+        ${options('tone', ['peaceful', 'wrathful', 'any'].map((k) => [k, qs(`t.${k}`)]))}${backBtn}`;
+    } else if (st === 3) {
+      html = `<h2 id="z-title">${esc(qs('q3'))}</h2><div class="rule"></div>
+        ${options('who', ['self', 'other', 'place'].map((k) => [k, qs(`f.${k}`)]))}${backBtn}`;
+    } else {
+      const [first, ...rest] = recommend();
+      const p = practices.find((x) => x.n === first);
+      const gloss = tr(`glosses.${first}`);
+      html = `<p class="eyebrow" id="z-title">${esc(qs('result'))} · ${esc(qs(`a.${qState.area}`))}</p>
+        <a class="quiz-result" href="#/${first}">
+          <img src="${IMG}web/${first}.jpg" alt="${esc(p.name)}">
+          <div>
+            <p class="folio">Nº ${pad(first)}</p>
+            <h2>${esc(p.name)}</h2>
+            ${gloss ? `<p class="gloss">${esc(gloss)}</p>` : ''}
+            <div class="rule"></div>
+            <p>${esc(purpose(first))}</p>
+            <span class="quiz-primary">${esc(qs('open'))} →</span>
+          </div>
+        </a>
+        ${rest.length ? `<p class="eyebrow quiz-also">${esc(qs('also'))}</p>
+        <div class="grid quiz-alts">${rest.map((n) => {
+          const x = practices.find((y) => y.n === n);
+          const g = tr(`glosses.${n}`);
+          return `<a class="card" href="#/${n}"><div class="img"><img src="${IMG}thumbs/${n}.jpg" alt="${esc(x.name)}" loading="lazy" width="400" height="600"></div>
+            <div class="meta"><div class="num">Nº ${pad(n)}</div><h3>${esc(x.name)}</h3>${g ? `<p class="en">${esc(g)}</p>` : ''}</div></a>`;
+        }).join('')}</div>` : ''}
+        <p class="quiz-note">${esc(qs('note'))}</p>
+        <button class="link" type="button" id="z-restart">↺ ${esc(qs('restart'))}</button>`;
+    }
+    zBody.innerHTML = `<div class="quiz-step">${html}</div>`;
+    quiz.scrollTop = 0;
+  }
+
+  zBody.addEventListener('click', (e) => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    if (b.id === 'z-start') qState.step = 1;
+    else if (b.id === 'z-back') qState.step -= 1;
+    else if (b.id === 'z-restart') qState = { step: 1, area: null, tone: null, who: null };
+    else if (b.dataset.area) { qState.area = b.dataset.area; qState.step = 2; }
+    else if (b.dataset.tone) { qState.tone = b.dataset.tone; qState.step = 3; }
+    else if (b.dataset.who) { qState.who = b.dataset.who; qState.step = 4; }
+    else return;
+    renderQuiz();
+    const first = zBody.querySelector('button, a');
+    if (first) first.focus({ preventScroll: true });
+  });
+
+  function openQuiz() {
+    if (quiz.hidden && reader.hidden) quizScroll = window.scrollY;
+    renderQuiz();
+    quiz.hidden = false;
+    document.body.classList.add('locked');
+    document.title = `${qs('title')} · Vajrakula`;
+    $('z-close').focus({ preventScroll: true });
+  }
+  function closeQuiz() {
+    if (quiz.hidden) return;
+    quiz.hidden = true;
+    if (reader.hidden) { document.body.classList.remove('locked'); window.scrollTo(0, quizScroll); }
+    document.title = `${tr('ui.title')} ${tr('ui.titleEm')} · Vajrakula`;
+  }
+  $('z-close').addEventListener('click', () => {
+    history.pushState('', '', location.pathname + location.search);
+    closeQuiz();
+  });
 
   // ── Inicio ──────────────────────────────────────────────
   const select = $('lang');

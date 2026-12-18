@@ -41,3 +41,8 @@ for code, _ in available:
         "(window.PUJAS_I18N = window.PUJAS_I18N || {})." + code + " = " + json.dumps(data, ensure_ascii=False) + ";\n",
         encoding="utf-8")
 print("idiomas:", ", ".join(c for c, _ in available), "->", out_dir.relative_to(ROOT))
+
+# Quiz "¿Qué práctica necesito?": estructura y textos en todos los idiomas.
+quiz = json.loads((ROOT / "content/quiz.json").read_text(encoding="utf-8"))
+(out_dir / "quiz.js").write_text("window.PUJAS_QUIZ = " + json.dumps(quiz, ensure_ascii=False) + ";\n", encoding="utf-8")
+print("quiz ->", (out_dir / "quiz.js").relative_to(ROOT))

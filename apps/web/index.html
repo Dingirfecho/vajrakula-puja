@@ -25,6 +25,11 @@
     <h1><span data-ui="title"></span> <em data-ui="titleEm"></em></h1>
     <p class="byline" data-ui="byline"></p>
     <p class="note" data-ui="note"></p>
+    <a class="quiz-cta" href="#/quiz">
+      <span class="quiz-cta-title" data-q="cta"></span>
+      <span class="quiz-cta-sub" data-q="ctaSub"></span>
+      <span class="quiz-cta-arrow" aria-hidden="true">→</span>
+    </a>
   </div>
 </header>
 
@@ -68,7 +73,16 @@
   </article>
 </div>
 
+<div class="reader quiz" id="quiz" role="dialog" aria-modal="true" aria-labelledby="z-title" hidden>
+  <div class="reader-bar">
+    <button class="link" id="z-close" type="button">← <span data-q="close"></span></button>
+    <span class="folio" id="z-step"></span>
+  </div>
+  <div class="quiz-body" id="z-body"></div>
+</div>
+
 <script src="data/base.js"></script>
+<script src="data/quiz.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

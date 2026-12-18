@@ -1,0 +1,621 @@
+{
+ "areas": [
+  {
+   "id": "health",
+   "practices": [
+    60,
+    61,
+    27,
+    12,
+    40,
+    55,
+    53
+   ]
+  },
+  {
+   "id": "protection",
+   "practices": [
+    56,
+    39,
+    41,
+    31,
+    59,
+    44,
+    52,
+    28,
+    108
+   ]
+  },
+  {
+   "id": "obstacles",
+   "practices": [
+    39,
+    28,
+    50,
+    13,
+    31,
+    42,
+    35,
+    36
+   ]
+  },
+  {
+   "id": "wealth",
+   "practices": [
+    48,
+    49,
+    16,
+    63,
+    3,
+    47,
+    50
+   ]
+  },
+  {
+   "id": "success",
+   "practices": [
+    36,
+    42,
+    65,
+    62,
+    25,
+    57,
+    43
+   ]
+  },
+  {
+   "id": "harmony",
+   "practices": [
+    22,
+    30,
+    43,
+    46,
+    67,
+    7,
+    59
+   ]
+  },
+  {
+   "id": "emotions",
+   "practices": [
+    67,
+    64,
+    63,
+    65,
+    66,
+    12,
+    15
+   ]
+  },
+  {
+   "id": "study",
+   "practices": [
+    17,
+    21,
+    38,
+    45,
+    18,
+    20,
+    80,
+    81,
+    86,
+    70
+   ]
+  },
+  {
+   "id": "meditation",
+   "practices": [
+    26,
+    34,
+    77,
+    99,
+    105,
+    96,
+    97,
+    66,
+    35,
+    101
+   ]
+  },
+  {
+   "id": "compassion",
+   "practices": [
+    7,
+    8,
+    2,
+    13,
+    75,
+    106,
+    68,
+    10
+   ]
+  },
+  {
+   "id": "vows",
+   "practices": [
+    37,
+    19,
+    69,
+    84,
+    85,
+    108,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "place",
+   "practices": [
+    11,
+    53,
+    33,
+    54,
+    14,
+    57,
+    94,
+    93
+   ]
+  },
+  {
+   "id": "sorcery",
+   "practices": [
+    23,
+    58,
+    44,
+    95,
+    107,
+    62
+   ]
+  },
+  {
+   "id": "creativity",
+   "practices": [
+    45,
+    46,
+    47,
+    18
+   ]
+  },
+  {
+   "id": "change",
+   "practices": [
+    5,
+    51,
+    32,
+    64,
+    41
+   ]
+  }
+ ],
+ "forOther": [
+  2,
+  7,
+  8,
+  13,
+  16,
+  32,
+  40,
+  42,
+  64,
+  68,
+  106
+ ],
+ "forPlace": [
+  11,
+  33,
+  53,
+  54,
+  14,
+  57,
+  94,
+  93,
+  15,
+  2,
+  68
+ ],
+ "strings": {
+  "en": {
+   "cta": "Which practice do I need?",
+   "ctaSub": "Answer three questions and find the deity to invoke.",
+   "title": "Which deity should I invoke?",
+   "intro": "Three short questions to guide you toward the practice that fits your situation.",
+   "start": "Begin",
+   "step": "Question {n} of 3",
+   "q1": "What do you need right now?",
+   "q2": "How does the situation feel?",
+   "q3": "Who is the practice for?",
+   "a": {
+    "health": "Health and healing",
+    "protection": "Protection and fear",
+    "obstacles": "Removing obstacles",
+    "wealth": "Abundance and resources",
+    "success": "Success in an undertaking",
+    "harmony": "Relationships and conflicts",
+    "emotions": "Difficult emotions",
+    "study": "Wisdom and study",
+    "meditation": "Meditation and realization",
+    "compassion": "Compassion and helping others",
+    "vows": "Vows and returning to the path",
+    "place": "A place, nature or local spirits",
+    "sorcery": "Curses, black magic or attacks",
+    "creativity": "Creativity and inspiration",
+    "change": "Changes, journeys, new beginnings"
+   },
+   "t": {
+    "peaceful": "I need calm, healing or clarity",
+    "wrathful": "I need strength to cut through something hard",
+    "any": "I'm not sure"
+   },
+   "f": {
+    "self": "For me",
+    "other": "For another person or a loved one",
+    "place": "For a place, a community or all beings"
+   },
+   "result": "Your practice",
+   "also": "Also suited to you",
+   "open": "Open the practice",
+   "restart": "Start again",
+   "back": "Back",
+   "close": "Close",
+   "note": "This is a guide, not a prescription. When in doubt, ask your lama."
+  },
+  "es": {
+   "cta": "¿Qué práctica necesito?",
+   "ctaSub": "Respondé tres preguntas y encontrá la deidad a invocar.",
+   "title": "¿A qué deidad invocar?",
+   "intro": "Tres preguntas breves para orientarte hacia la práctica que corresponde a tu situación.",
+   "start": "Comenzar",
+   "step": "Pregunta {n} de 3",
+   "q1": "¿Qué necesitás ahora?",
+   "q2": "¿Cómo se siente la situación?",
+   "q3": "¿Para quién es la práctica?",
+   "a": {
+    "health": "Salud y sanación",
+    "protection": "Protección y miedos",
+    "obstacles": "Quitar obstáculos",
+    "wealth": "Abundancia y recursos",
+    "success": "Éxito en un proyecto",
+    "harmony": "Relaciones y conflictos",
+    "emotions": "Emociones difíciles",
+    "study": "Sabiduría y estudio",
+    "meditation": "Meditación y realización",
+    "compassion": "Compasión y ayudar a otros",
+    "vows": "Votos y volver al camino",
+    "place": "Un lugar, la naturaleza o espíritus locales",
+    "sorcery": "Maldiciones, magia negra o ataques",
+    "creativity": "Creatividad e inspiración",
+    "change": "Cambios, viajes y nuevos comienzos"
+   },
+   "t": {
+    "peaceful": "Necesito calma, sanación o claridad",
+    "wrathful": "Necesito fuerza para cortar algo difícil",
+    "any": "No estoy seguro"
+   },
+   "f": {
+    "self": "Para mí",
+    "other": "Para otra persona o un ser querido",
+    "place": "Para un lugar, una comunidad o todos los seres"
+   },
+   "result": "Tu práctica",
+   "also": "También te pueden servir",
+   "open": "Abrir la práctica",
+   "restart": "Volver a empezar",
+   "back": "Atrás",
+   "close": "Cerrar",
+   "note": "Es una orientación, no una prescripción. Ante cualquier duda, consultá a tu lama."
+  },
+  "pt": {
+   "cta": "De qual prática eu preciso?",
+   "ctaSub": "Responda a três perguntas e encontre a deidade a invocar.",
+   "title": "Qual deidade devo invocar?",
+   "intro": "Três perguntas breves para orientar você à prática que corresponde à sua situação.",
+   "start": "Começar",
+   "step": "Pergunta {n} de 3",
+   "q1": "Do que você precisa agora?",
+   "q2": "Como a situação se sente?",
+   "q3": "Para quem é a prática?",
+   "a": {
+    "health": "Saúde e cura",
+    "protection": "Proteção e medos",
+    "obstacles": "Remover obstáculos",
+    "wealth": "Abundância e recursos",
+    "success": "Sucesso num projeto",
+    "harmony": "Relações e conflitos",
+    "emotions": "Emoções difíceis",
+    "study": "Sabedoria e estudo",
+    "meditation": "Meditação e realização",
+    "compassion": "Compaixão e ajudar os outros",
+    "vows": "Votos e voltar ao caminho",
+    "place": "Um lugar, a natureza ou espíritos locais",
+    "sorcery": "Maldições, magia negra ou ataques",
+    "creativity": "Criatividade e inspiração",
+    "change": "Mudanças, viagens e recomeços"
+   },
+   "t": {
+    "peaceful": "Preciso de calma, cura ou clareza",
+    "wrathful": "Preciso de força para cortar algo difícil",
+    "any": "Não tenho certeza"
+   },
+   "f": {
+    "self": "Para mim",
+    "other": "Para outra pessoa ou um ente querido",
+    "place": "Para um lugar, uma comunidade ou todos os seres"
+   },
+   "result": "Sua prática",
+   "also": "Também podem servir",
+   "open": "Abrir a prática",
+   "restart": "Recomeçar",
+   "back": "Voltar",
+   "close": "Fechar",
+   "note": "É uma orientação, não uma prescrição. Em caso de dúvida, consulte seu lama."
+  },
+  "fr": {
+   "cta": "De quelle pratique ai-je besoin ?",
+   "ctaSub": "Réponds à trois questions et trouve la divinité à invoquer.",
+   "title": "Quelle divinité invoquer ?",
+   "intro": "Trois courtes questions pour t'orienter vers la pratique qui correspond à ta situation.",
+   "start": "Commencer",
+   "step": "Question {n} sur 3",
+   "q1": "De quoi as-tu besoin maintenant ?",
+   "q2": "Comment se présente la situation ?",
+   "q3": "Pour qui est la pratique ?",
+   "a": {
+    "health": "Santé et guérison",
+    "protection": "Protection et peurs",
+    "obstacles": "Lever les obstacles",
+    "wealth": "Abondance et ressources",
+    "success": "Réussite d'un projet",
+    "harmony": "Relations et conflits",
+    "emotions": "Émotions difficiles",
+    "study": "Sagesse et étude",
+    "meditation": "Méditation et réalisation",
+    "compassion": "Compassion et aide aux autres",
+    "vows": "Vœux et retour sur la voie",
+    "place": "Un lieu, la nature ou les esprits locaux",
+    "sorcery": "Malédictions, magie noire ou attaques",
+    "creativity": "Créativité et inspiration",
+    "change": "Changements, voyages et nouveaux départs"
+   },
+   "t": {
+    "peaceful": "J'ai besoin de calme, de guérison ou de clarté",
+    "wrathful": "J'ai besoin de force pour trancher quelque chose de difficile",
+    "any": "Je ne sais pas"
+   },
+   "f": {
+    "self": "Pour moi",
+    "other": "Pour une autre personne ou un proche",
+    "place": "Pour un lieu, une communauté ou tous les êtres"
+   },
+   "result": "Ta pratique",
+   "also": "Peuvent aussi te convenir",
+   "open": "Ouvrir la pratique",
+   "restart": "Recommencer",
+   "back": "Retour",
+   "close": "Fermer",
+   "note": "C'est une orientation, pas une prescription. En cas de doute, demande à ton lama."
+  },
+  "de": {
+   "cta": "Welche Praxis brauche ich?",
+   "ctaSub": "Beantworte drei Fragen und finde die Gottheit, die du anrufen kannst.",
+   "title": "Welche Gottheit soll ich anrufen?",
+   "intro": "Drei kurze Fragen, die dich zur Praxis führen, die zu deiner Lage passt.",
+   "start": "Beginnen",
+   "step": "Frage {n} von 3",
+   "q1": "Was brauchst du jetzt?",
+   "q2": "Wie fühlt sich die Situation an?",
+   "q3": "Für wen ist die Praxis?",
+   "a": {
+    "health": "Gesundheit und Heilung",
+    "protection": "Schutz und Ängste",
+    "obstacles": "Hindernisse beseitigen",
+    "wealth": "Fülle und Ressourcen",
+    "success": "Erfolg eines Vorhabens",
+    "harmony": "Beziehungen und Konflikte",
+    "emotions": "Schwierige Emotionen",
+    "study": "Weisheit und Studium",
+    "meditation": "Meditation und Verwirklichung",
+    "compassion": "Mitgefühl und anderen helfen",
+    "vows": "Gelübde und Rückkehr zum Pfad",
+    "place": "Ein Ort, die Natur oder örtliche Geister",
+    "sorcery": "Flüche, schwarze Magie oder Angriffe",
+    "creativity": "Kreativität und Inspiration",
+    "change": "Veränderungen, Reisen, Neuanfänge"
+   },
+   "t": {
+    "peaceful": "Ich brauche Ruhe, Heilung oder Klarheit",
+    "wrathful": "Ich brauche Kraft, um etwas Schwieriges zu durchtrennen",
+    "any": "Ich bin nicht sicher"
+   },
+   "f": {
+    "self": "Für mich",
+    "other": "Für einen anderen Menschen oder einen geliebten Menschen",
+    "place": "Für einen Ort, eine Gemeinschaft oder alle Wesen"
+   },
+   "result": "Deine Praxis",
+   "also": "Ebenfalls passend",
+   "open": "Praxis öffnen",
+   "restart": "Neu beginnen",
+   "back": "Zurück",
+   "close": "Schließen",
+   "note": "Dies ist eine Orientierung, keine Vorschrift. Im Zweifel frage deinen Lama."
+  },
+  "el": {
+   "cta": "Ποια άσκηση χρειάζομαι;",
+   "ctaSub": "Απάντησε σε τρεις ερωτήσεις και βρες τη θεότητα που θα επικαλεστείς.",
+   "title": "Ποια θεότητα να επικαλεστώ;",
+   "intro": "Τρεις σύντομες ερωτήσεις για να σε οδηγήσουν στην άσκηση που ταιριάζει στην κατάστασή σου.",
+   "start": "Αρχή",
+   "step": "Ερώτηση {n} από 3",
+   "q1": "Τι χρειάζεσαι τώρα;",
+   "q2": "Πώς νιώθεις την κατάσταση;",
+   "q3": "Για ποιον είναι η άσκηση;",
+   "a": {
+    "health": "Υγεία και θεραπεία",
+    "protection": "Προστασία και φόβοι",
+    "obstacles": "Άρση εμποδίων",
+    "wealth": "Αφθονία και πόροι",
+    "success": "Επιτυχία ενός εγχειρήματος",
+    "harmony": "Σχέσεις και συγκρούσεις",
+    "emotions": "Δύσκολα συναισθήματα",
+    "study": "Σοφία και μελέτη",
+    "meditation": "Διαλογισμός και πραγμάτωση",
+    "compassion": "Συμπόνια και βοήθεια στους άλλους",
+    "vows": "Όρκοι και επιστροφή στο μονοπάτι",
+    "place": "Ένας τόπος, η φύση ή τοπικά πνεύματα",
+    "sorcery": "Κατάρες, μαύρη μαγεία ή επιθέσεις",
+    "creativity": "Δημιουργικότητα και έμπνευση",
+    "change": "Αλλαγές, ταξίδια, νέα ξεκινήματα"
+   },
+   "t": {
+    "peaceful": "Χρειάζομαι ηρεμία, θεραπεία ή διαύγεια",
+    "wrathful": "Χρειάζομαι δύναμη για να κόψω κάτι δύσκολο",
+    "any": "Δεν είμαι σίγουρος"
+   },
+   "f": {
+    "self": "Για μένα",
+    "other": "Για άλλο πρόσωπο ή αγαπημένο πρόσωπο",
+    "place": "Για έναν τόπο, μια κοινότητα ή όλα τα όντα"
+   },
+   "result": "Η άσκησή σου",
+   "also": "Σου ταιριάζουν επίσης",
+   "open": "Άνοιξε την άσκηση",
+   "restart": "Από την αρχή",
+   "back": "Πίσω",
+   "close": "Κλείσιμο",
+   "note": "Είναι προσανατολισμός, όχι συνταγή. Αν έχεις αμφιβολίες, ρώτησε τον λάμα σου."
+  },
+  "hi": {
+   "cta": "मुझे कौन-सी साधना चाहिए?",
+   "ctaSub": "तीन प्रश्नों के उत्तर दो और आह्वान के लिए देवता खोजो।",
+   "title": "किस देवता का आह्वान करूँ?",
+   "intro": "तीन छोटे प्रश्न, जो तुम्हें तुम्हारी स्थिति के अनुकूल साधना तक ले जाएँगे।",
+   "start": "आरंभ करें",
+   "step": "प्रश्न {n} / 3",
+   "q1": "अभी तुम्हें किसकी आवश्यकता है?",
+   "q2": "स्थिति कैसी लगती है?",
+   "q3": "साधना किसके लिए है?",
+   "a": {
+    "health": "स्वास्थ्य और उपचार",
+    "protection": "रक्षा और भय",
+    "obstacles": "बाधाएँ दूर करना",
+    "wealth": "समृद्धि और संसाधन",
+    "success": "किसी कार्य में सफलता",
+    "harmony": "संबंध और विवाद",
+    "emotions": "कठिन भावनाएँ",
+    "study": "प्रज्ञा और अध्ययन",
+    "meditation": "ध्यान और साक्षात्कार",
+    "compassion": "करुणा और दूसरों की सहायता",
+    "vows": "व्रत और मार्ग पर लौटना",
+    "place": "कोई स्थान, प्रकृति या स्थानीय आत्माएँ",
+    "sorcery": "शाप, काला जादू या आक्रमण",
+    "creativity": "सृजनशीलता और प्रेरणा",
+    "change": "परिवर्तन, यात्रा और नई शुरुआत"
+   },
+   "t": {
+    "peaceful": "मुझे शांति, उपचार या स्पष्टता चाहिए",
+    "wrathful": "मुझे किसी कठिन बात को काटने का बल चाहिए",
+    "any": "मैं निश्चित नहीं हूँ"
+   },
+   "f": {
+    "self": "मेरे लिए",
+    "other": "किसी अन्य व्यक्ति या प्रियजन के लिए",
+    "place": "किसी स्थान, समुदाय या सभी प्राणियों के लिए"
+   },
+   "result": "तुम्हारी साधना",
+   "also": "ये भी उपयुक्त हैं",
+   "open": "साधना खोलें",
+   "restart": "फिर से शुरू करें",
+   "back": "पीछे",
+   "close": "बंद करें",
+   "note": "यह एक मार्गदर्शन है, आदेश नहीं। संदेह हो तो अपने लामा से पूछो।"
+  },
+  "zh": {
+   "cta": "我需要哪一个修法？",
+   "ctaSub": "回答三个问题，找到应当祈请的本尊。",
+   "title": "应当祈请哪位本尊？",
+   "intro": "三个简短的问题，引导你找到契合当下处境的修法。",
+   "start": "开始",
+   "step": "第 {n} 题，共 3 题",
+   "q1": "你现在需要什么？",
+   "q2": "这个处境给你什么感受？",
+   "q3": "这个修法是为谁而修？",
+   "a": {
+    "health": "健康与疗愈",
+    "protection": "护佑与恐惧",
+    "obstacles": "遣除障碍",
+    "wealth": "富足与资源",
+    "success": "事业成功",
+    "harmony": "人际关系与冲突",
+    "emotions": "困难的情绪",
+    "study": "智慧与学习",
+    "meditation": "禅修与证悟",
+    "compassion": "慈悲与利他",
+    "vows": "誓戒与重回正道",
+    "place": "某个地方、自然或地方神灵",
+    "sorcery": "诅咒、黑法或攻击",
+    "creativity": "创造力与灵感",
+    "change": "变化、旅行与新的开始"
+   },
+   "t": {
+    "peaceful": "我需要平静、疗愈或清明",
+    "wrathful": "我需要力量来斩断困难",
+    "any": "我不确定"
+   },
+   "f": {
+    "self": "为我自己",
+    "other": "为他人或亲人",
+    "place": "为某个地方、团体或一切众生"
+   },
+   "result": "你的修法",
+   "also": "同样适合你",
+   "open": "打开修法",
+   "restart": "重新开始",
+   "back": "返回",
+   "close": "关闭",
+   "note": "这只是指引，并非处方。如有疑问，请请教你的上师。"
+  }
+ },
+ "wrathful": [
+  6,
+  14,
+  33,
+  44,
+  48,
+  50,
+  52,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108
+ ],
+ "semiWrathful": [
+  36,
+  43,
+  49,
+  53,
+  54,
+  58,
+  59,
+  60,
+  61,
+  62
+ ]
+}
