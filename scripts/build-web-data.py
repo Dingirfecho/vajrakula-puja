@@ -34,6 +34,8 @@ base = {
         for p in i18n.INDEX["practices"]
     ],
 }
+# Calendario lunar de práctica (12 meses de 30 días)
+base["calendar"] = json.loads((ROOT / "content/calendar.json").read_text(encoding="utf-8"))["months"]
 (out_dir / "base.js").write_text("window.PUJAS = " + json.dumps(base, ensure_ascii=False) + ";\n", encoding="utf-8")
 for code, _ in available:
     data = json.loads((ROOT / f"content/i18n/{code}.json").read_text(encoding="utf-8"))

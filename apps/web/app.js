@@ -1,5 +1,5 @@
 (function () {
-  const { langs, sections, practices } = window.PUJAS;
+  const { langs, sections, practices, calendar } = window.PUJAS;
   const I18N = (window.PUJAS_I18N = window.PUJAS_I18N || {});
   const IMG = '../../assets/images/';
   const CODES = langs.map((l) => l.code);
@@ -375,7 +375,8 @@
 
 
   // ── Páginas: prólogo, prefacio y cómo hacer la puja ─────
-  const PAGES = { '#/prologo': 'foreword', '#/prefacio': 'preface', '#/puja': 'puja' };
+  const PAGES = { '#/prologo': 'foreword', '#/prefacio': 'preface', '#/puja': 'puja', '#/calendario': 'calendar' };
+  let calMonth = 0;
   const page = $('page');
   let pageDoc = null;
   let pageScroll = 0;
@@ -407,18 +408,36 @@
       </g>
       ${marks}
       <text class="pl-dir" y="-186">${esc(d.n)}</text><text class="pl-dir" y="200">${esc(d.s)}</text>
-      <text class="pl-dir" x="196" y="5">${esc(d.e)}</text><text class="pl-dir" x="-196" y="5">${esc(d.w)}</text>
+      <text class="pl-dir east" x="196" y="5">${esc(d.e)}</text><path class="pl-east" d="M178 -16 L190 -28 L202 -16"/><text class="pl-dir" x="-196" y="5">${esc(d.w)}</text>
     </svg>`;
     const legend = items.map((it, i) => `<li data-i="${i}"><span class="pl-num">${i === 0 ? '✦' : i}</span>
       <div><strong>${esc(it.label)}</strong><span>${esc(it.desc)}</span></div></li>`).join('');
     return `<figure class="plate">
-      <figcaption id="pl-cap"><span class="eyebrow">${esc(tr('intro.ui.plate'))}</span><span class="pl-hint">${esc(tr('intro.ui.plateHint'))}</span></figcaption>
+      <figcaption id="pl-cap"><span class="eyebrow">${esc(tr('intro.ui.plate'))}</span><span class="pl-hint">${esc(tr('intro.ui.plateHint'))}</span><span class="pl-east-note">${esc(tr('intro.calendar.east'))}</span></figcaption>
       <div class="plate-grid">${svg}<ol class="pl-legend">${legend}</ol></div>
     </figure>`;
   }
 
+  function renderCalendar() {
+    const c = tr('intro.calendar');
+    const cat = (s) => s.split('/').map((x) => c.cats[x] || x).join(' · ');
+    const tabsHtml = calendar.map((_, i) => `<button type="button" class="cal-tab${i === calMonth ? ' on' : ''}" data-m="${i}" aria-pressed="${i === calMonth}">${i + 1}</button>`).join('');
+    const rows = calendar[calMonth].map(([day, n, k]) => {
+      const p = practices.find((x) => x.n === n);
+      return `<li><a href="#/${n}"><span class="cal-day">${day}</span>
+        <img src="${IMG}thumbs/${n}.jpg" alt="" loading="lazy" width="400" height="600">
+        <span class="cal-name"><strong>${esc(p.name)}</strong><small>Nº ${pad(n)} · ${esc(cat(k))}</small></span></a></li>`;
+    }).join('');
+    $('p-body').innerHTML = `<header><p class="eyebrow">${esc(c.by)}</p><h2 id="p-title">${esc(c.title)}</h2><div class="rule"></div></header>
+      <div class="page-text"><p>${esc(c.intro)}</p></div>
+      <div class="cal-months" role="group" aria-label="${esc(c.month)}"><span class="eyebrow">${esc(c.month)}</span>${tabsHtml}</div>
+      <ol class="cal-list">${rows}</ol>`;
+    document.title = `${c.title} · ${tr('ui.title')} ${tr('ui.titleEm')}`;
+  }
+
   function renderPage(key) {
     pageDoc = key;
+    if (key === 'calendar') return renderCalendar();
     const doc = tr(`intro.${key}`);
     const body = doc.blocks.map((b) => {
       const t = esc(b.x || '');
@@ -441,6 +460,8 @@
     page.querySelectorAll('.pl-item, .pl-legend li').forEach((el) => el.classList.toggle('on', el.dataset.i === String(i)));
   }
   page.addEventListener('click', (e) => {
+    const m = e.target.closest('.cal-tab');
+    if (m) { calMonth = +m.dataset.m; renderCalendar(); page.querySelector(`.cal-tab[data-m="${calMonth}"]`).focus(); return; }
     const el = e.target.closest('.pl-item, .pl-legend li');
     if (el) selectPlate(el.dataset.i);
   });

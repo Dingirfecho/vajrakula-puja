@@ -327,6 +327,24 @@ main { max-width: 1240px; margin: 0 auto; padding: 0 var(--pad) 64px; }
 .pl-item.on text { fill: var(--vk-midnight); }
 .pl-item.center.on .pl-hub { fill: var(--vk-lapis); stroke: var(--vk-gilt); }
 .pl-dir { fill: var(--vk-bone-dim); font-family: var(--vk-font-sans); font-size: 13px; letter-spacing: .2em; text-anchor: middle; }
+.pl-dir.east { fill: var(--vk-gilt-soft); font-weight: 500; }
+.pl-east { fill: none; stroke: var(--vk-gilt-soft); stroke-width: 1.5; transform: rotate(90deg); transform-box: fill-box; transform-origin: center; }
+.pl-east-note { width: 100%; font-family: var(--vk-font-display); font-style: italic; font-size: 17px; color: var(--vk-gilt-soft); }
+.cal-months { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 8px 0 20px; }
+.cal-months .eyebrow { margin-right: 8px; }
+.cal-tab {
+  min-width: 40px; min-height: 40px; cursor: pointer; background: var(--vk-indigo); color: var(--vk-bone);
+  border: 1px solid var(--vk-rule-strong); font-family: var(--vk-font-mono); font-size: 14px;
+}
+.cal-tab:hover { border-color: var(--vk-gilt); }
+.cal-tab.on { background: var(--vk-gilt); border-color: var(--vk-gilt); color: var(--vk-midnight); }
+.cal-list { list-style: none; margin: 0; padding: 0; }
+.cal-list a { display: grid; grid-template-columns: 34px 44px 1fr; gap: 14px; align-items: center; padding: 8px 4px; border-bottom: 1px solid var(--vk-rule); color: inherit; text-decoration: none; }
+.cal-list a:hover { background: var(--vk-indigo); }
+.cal-day { font-family: var(--vk-font-mono); font-size: 15px; color: var(--vk-gilt-soft); text-align: right; }
+.cal-list img { width: 44px; height: 66px; object-fit: cover; border: 1px solid var(--vk-rule-strong); }
+.cal-name strong { display: block; font-family: "Cormorant Garamond", serif; font-weight: 400; font-size: 20px; line-height: 1.15; }
+.cal-name small { display: block; font-size: 13px; color: var(--vk-bone-dim); }
 .pl-legend { list-style: none; margin: 0; padding: 0; }
 .pl-legend li { display: grid; grid-template-columns: 30px 1fr; gap: 10px; padding: 8px 6px; border-bottom: 1px solid var(--vk-rule); cursor: pointer; }
 .pl-legend li.on { background: var(--vk-lapis); }

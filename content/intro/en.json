@@ -326,5 +326,52 @@
    "label": "Washing water",
    "desc": "A bowl of water for washing."
   }
- ]
+ ],
+ "calendar": {
+  "nav": "Lunar calendar",
+  "title": "The calendar of practice",
+  "by": "The 108 Practices from the Land of Oddiyana",
+  "intro": "One may also use a calendar starting with the first day of the new lunar year. It is not necessary to strictly follow it and one can practice in a way that suits the situation or choose to follow this guide to daily practice:",
+  "month": "Month",
+  "day": "Day",
+  "east": "The plate faces east.",
+  "cats": {
+   "Activity": "Activity",
+   "Arts": "Arts",
+   "Compassion": "Compassion",
+   "Dakini Day": "Dakini Day",
+   "Debate": "Debate",
+   "Dharmapala Day": "Dharmapala Day",
+   "Dzogchen Master": "Dzogchen Master",
+   "Female Deity": "Female Deity",
+   "Five Families": "Five Families",
+   "Guru Day": "Guru Day",
+   "Healing": "Healing",
+   "Nature": "Nature",
+   "Poison": "Poison",
+   "Light": "Light",
+   "Sun": "Sun",
+   "Local Protector": "Local Protector",
+   "Long Life": "Long Life",
+   "Magnetizing": "Magnetizing",
+   "Mahasiddha": "Mahasiddha",
+   "Mandala": "Mandala",
+   "Mantra Success": "Mantra Success",
+   "Master": "Master",
+   "Munindra": "Munindra",
+   "Nalanda Master": "Nalanda Master",
+   "Peaceful Power": "Peaceful Power",
+   "Planetary": "Planetary",
+   "Protection": "Protection",
+   "Three Lords": "Three Lords",
+   "Wealth": "Wealth",
+   "Wisdom": "Wisdom",
+   "Wrathful Female": "Wrathful Female",
+   "Wrathful Healing": "Wrathful Healing",
+   "Wrathful Lord": "Wrathful Lord",
+   "Wrathful Nature": "Wrathful Nature",
+   "Wrathful Wealth": "Wrathful Wealth",
+   "Wrathful Wisdom": "Wrathful Wisdom"
+  }
+ }
 }

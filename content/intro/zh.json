@@ -326,5 +326,52 @@
    "label": "洗濯水",
    "desc": "一碗洗濯用的水。"
   }
- ]
+ ],
+ "calendar": {
+  "nav": "农历修持日历",
+  "title": "修持日历",
+  "by": "邬金国的一百零八种修法",
+  "intro": "也可以使用从农历新年第一天开始的日历。不必严格遵循，可以依情况修持，或选择依照这份每日修持指南：",
+  "month": "月",
+  "day": "日",
+  "east": "供养盘朝向东方。",
+  "cats": {
+   "Activity": "事业",
+   "Arts": "艺术",
+   "Compassion": "慈悲",
+   "Dakini Day": "空行母日",
+   "Debate": "辩论",
+   "Dharmapala Day": "护法日",
+   "Dzogchen Master": "大圆满上师",
+   "Female Deity": "女性本尊",
+   "Five Families": "五方佛部",
+   "Guru Day": "上师日",
+   "Healing": "疗愈",
+   "Nature": "自然",
+   "Poison": "毒害",
+   "Light": "光明",
+   "Sun": "太阳",
+   "Local Protector": "地方护法",
+   "Long Life": "长寿",
+   "Magnetizing": "怀摄",
+   "Mahasiddha": "大成就者",
+   "Mandala": "坛城",
+   "Mantra Success": "咒语成就",
+   "Master": "上师",
+   "Munindra": "能仁王",
+   "Nalanda Master": "那烂陀上师",
+   "Peaceful Power": "寂静威力",
+   "Planetary": "星曜",
+   "Protection": "护佑",
+   "Three Lords": "三怙主",
+   "Wealth": "财富",
+   "Wisdom": "智慧",
+   "Wrathful Female": "忿怒女尊",
+   "Wrathful Healing": "忿怒疗愈",
+   "Wrathful Lord": "忿怒怙主",
+   "Wrathful Nature": "忿怒自然",
+   "Wrathful Wealth": "忿怒财富",
+   "Wrathful Wisdom": "忿怒智慧"
+  }
+ }
 }

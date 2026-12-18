@@ -326,5 +326,52 @@
    "label": "Waschwasser",
    "desc": "Eine Schale Wasser zum Waschen."
   }
- ]
+ ],
+ "calendar": {
+  "nav": "Mondkalender",
+  "title": "Der Übungskalender",
+  "by": "Die 108 Praktiken aus dem Land Oddiyana",
+  "intro": "Man kann auch einen Kalender verwenden, der mit dem ersten Tag des neuen Mondjahres beginnt. Es ist nicht nötig, ihm streng zu folgen; man kann so praktizieren, wie es der Situation entspricht, oder diesem Leitfaden für die tägliche Praxis folgen:",
+  "month": "Monat",
+  "day": "Tag",
+  "east": "Der Teller wird nach Osten ausgerichtet.",
+  "cats": {
+   "Activity": "Aktivität",
+   "Arts": "Künste",
+   "Compassion": "Mitgefühl",
+   "Dakini Day": "Dakini-Tag",
+   "Debate": "Debatte",
+   "Dharmapala Day": "Dharmapala-Tag",
+   "Dzogchen Master": "Dzogchen-Meister",
+   "Female Deity": "Weibliche Gottheit",
+   "Five Families": "Fünf Familien",
+   "Guru Day": "Guru-Tag",
+   "Healing": "Heilung",
+   "Nature": "Natur",
+   "Poison": "Gifte",
+   "Light": "Licht",
+   "Sun": "Sonne",
+   "Local Protector": "Örtlicher Beschützer",
+   "Long Life": "Langes Leben",
+   "Magnetizing": "Magnetisieren",
+   "Mahasiddha": "Mahasiddha",
+   "Mandala": "Mandala",
+   "Mantra Success": "Mantra-Erfolg",
+   "Master": "Meister",
+   "Munindra": "Munindra",
+   "Nalanda Master": "Nalanda-Meister",
+   "Peaceful Power": "Friedvolle Kraft",
+   "Planetary": "Planeten",
+   "Protection": "Schutz",
+   "Three Lords": "Drei Herren",
+   "Wealth": "Reichtum",
+   "Wisdom": "Weisheit",
+   "Wrathful Female": "Zornvolle Weibliche",
+   "Wrathful Healing": "Zornvolle Heilung",
+   "Wrathful Lord": "Zornvoller Herr",
+   "Wrathful Nature": "Zornvolle Natur",
+   "Wrathful Wealth": "Zornvoller Reichtum",
+   "Wrathful Wisdom": "Zornvolle Weisheit"
+  }
+ }
 }

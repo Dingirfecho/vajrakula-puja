@@ -326,5 +326,52 @@
    "label": "Água para lavar",
    "desc": "Uma tigela de água para lavar."
   }
- ]
+ ],
+ "calendar": {
+  "nav": "Calendário lunar",
+  "title": "O calendário de prática",
+  "by": "As 108 práticas da terra de Oddiyana",
+  "intro": "Também se pode usar um calendário que começa no primeiro dia do novo ano lunar. Não é necessário segui-lo rigorosamente: pode-se praticar como convier a cada situação, ou escolher seguir este guia de prática diária:",
+  "month": "Mês",
+  "day": "Dia",
+  "east": "O prato fica orientado para o leste.",
+  "cats": {
+   "Activity": "Atividade",
+   "Arts": "Artes",
+   "Compassion": "Compaixão",
+   "Dakini Day": "Dia das Dakinis",
+   "Debate": "Debate",
+   "Dharmapala Day": "Dia do Dharmapala",
+   "Dzogchen Master": "Mestre Dzogchen",
+   "Female Deity": "Deidade feminina",
+   "Five Families": "Cinco Famílias",
+   "Guru Day": "Dia do Guru",
+   "Healing": "Cura",
+   "Nature": "Natureza",
+   "Poison": "Venenos",
+   "Light": "Luz",
+   "Sun": "Sol",
+   "Local Protector": "Protetor local",
+   "Long Life": "Longa vida",
+   "Magnetizing": "Magnetizar",
+   "Mahasiddha": "Mahasiddha",
+   "Mandala": "Mandala",
+   "Mantra Success": "Êxito do mantra",
+   "Master": "Mestre",
+   "Munindra": "Munindra",
+   "Nalanda Master": "Mestre de Nalanda",
+   "Peaceful Power": "Poder pacífico",
+   "Planetary": "Planetas",
+   "Protection": "Proteção",
+   "Three Lords": "Três Senhores",
+   "Wealth": "Riqueza",
+   "Wisdom": "Sabedoria",
+   "Wrathful Female": "Feminina irada",
+   "Wrathful Healing": "Cura irada",
+   "Wrathful Lord": "Senhor irado",
+   "Wrathful Nature": "Natureza irada",
+   "Wrathful Wealth": "Riqueza irada",
+   "Wrathful Wisdom": "Sabedoria irada"
+  }
+ }
 }

@@ -326,5 +326,52 @@
    "label": "Eau pour se laver",
    "desc": "Un bol d'eau pour se laver."
   }
- ]
+ ],
+ "calendar": {
+  "nav": "Calendrier lunaire",
+  "title": "Le calendrier de pratique",
+  "by": "Les 108 pratiques de la terre d'Oddiyana",
+  "intro": "On peut aussi utiliser un calendrier qui commence le premier jour de la nouvelle année lunaire. Il n'est pas nécessaire de le suivre strictement : on peut pratiquer selon la situation, ou choisir de suivre ce guide de pratique quotidienne :",
+  "month": "Mois",
+  "day": "Jour",
+  "east": "Le plateau est orienté vers l'est.",
+  "cats": {
+   "Activity": "Activité",
+   "Arts": "Arts",
+   "Compassion": "Compassion",
+   "Dakini Day": "Jour des Dakinis",
+   "Debate": "Débat",
+   "Dharmapala Day": "Jour du Dharmapala",
+   "Dzogchen Master": "Maître Dzogchen",
+   "Female Deity": "Divinité féminine",
+   "Five Families": "Cinq Familles",
+   "Guru Day": "Jour du Guru",
+   "Healing": "Guérison",
+   "Nature": "Nature",
+   "Poison": "Poisons",
+   "Light": "Lumière",
+   "Sun": "Soleil",
+   "Local Protector": "Protecteur local",
+   "Long Life": "Longue vie",
+   "Magnetizing": "Magnétiser",
+   "Mahasiddha": "Mahasiddha",
+   "Mandala": "Mandala",
+   "Mantra Success": "Réussite du mantra",
+   "Master": "Maître",
+   "Munindra": "Munindra",
+   "Nalanda Master": "Maître de Nalanda",
+   "Peaceful Power": "Pouvoir paisible",
+   "Planetary": "Planètes",
+   "Protection": "Protection",
+   "Three Lords": "Trois Seigneurs",
+   "Wealth": "Richesse",
+   "Wisdom": "Sagesse",
+   "Wrathful Female": "Féminine courroucée",
+   "Wrathful Healing": "Guérison courroucée",
+   "Wrathful Lord": "Seigneur courroucé",
+   "Wrathful Nature": "Nature courroucée",
+   "Wrathful Wealth": "Richesse courroucée",
+   "Wrathful Wisdom": "Sagesse courroucée"
+  }
+ }
 }

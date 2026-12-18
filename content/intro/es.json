@@ -326,5 +326,52 @@
    "label": "Agua para lavar",
    "desc": "Un cuenco de agua para lavar."
   }
- ]
+ ],
+ "calendar": {
+  "nav": "Calendario lunar",
+  "title": "El calendario de práctica",
+  "by": "Las 108 prácticas de la tierra de Oddiyana",
+  "intro": "También se puede usar un calendario que comienza el primer día del nuevo año lunar. No es necesario seguirlo estrictamente: se puede practicar como convenga a cada situación, o elegir seguir esta guía de práctica diaria:",
+  "month": "Mes",
+  "day": "Día",
+  "east": "El plato se orienta hacia el este.",
+  "cats": {
+   "Activity": "Actividad",
+   "Arts": "Artes",
+   "Compassion": "Compasión",
+   "Dakini Day": "Día de las Dakinis",
+   "Debate": "Debate",
+   "Dharmapala Day": "Día del Dharmapala",
+   "Dzogchen Master": "Maestro Dzogchen",
+   "Female Deity": "Deidad femenina",
+   "Five Families": "Cinco Familias",
+   "Guru Day": "Día del Gurú",
+   "Healing": "Sanación",
+   "Nature": "Naturaleza",
+   "Poison": "Venenos",
+   "Light": "Luz",
+   "Sun": "Sol",
+   "Local Protector": "Protector local",
+   "Long Life": "Larga vida",
+   "Magnetizing": "Magnetizar",
+   "Mahasiddha": "Mahasiddha",
+   "Mandala": "Mandala",
+   "Mantra Success": "Éxito del mantra",
+   "Master": "Maestro",
+   "Munindra": "Munindra",
+   "Nalanda Master": "Maestro de Nalanda",
+   "Peaceful Power": "Poder pacífico",
+   "Planetary": "Planetas",
+   "Protection": "Protección",
+   "Three Lords": "Tres Señores",
+   "Wealth": "Riqueza",
+   "Wisdom": "Sabiduría",
+   "Wrathful Female": "Femenina colérica",
+   "Wrathful Healing": "Sanación colérica",
+   "Wrathful Lord": "Señor colérico",
+   "Wrathful Nature": "Naturaleza colérica",
+   "Wrathful Wealth": "Riqueza colérica",
+   "Wrathful Wisdom": "Sabiduría colérica"
+  }
+ }
 }
