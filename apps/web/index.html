@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 108 Practices of Oddiyana · Vajrakula</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&family=Spectral:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="vk-grain">
+
+<header class="masthead">
+  <div class="bar">
+    <a class="wordmark" href="#">VAJRAKULA</a>
+    <span class="folio">108 · PUJAS</span>
+  </div>
+  <div class="title">
+    <p class="eyebrow">Upadesha de Guru Vimalamitra</p>
+    <h1>The 108 Practices <em>of Oddiyana</em></h1>
+    <p class="byline">Lama Dorje Sherab · prólogo de Lama Fede Andino</p>
+  </div>
+</header>
+
+<nav class="toolbar" aria-label="Secciones">
+  <div class="toolbar-inner">
+    <ul class="tabs" id="tabs"></ul>
+    <label class="search">
+      <span class="sr-only">Buscar</span>
+      <input id="q" type="search" placeholder="Buscar por nombre o número" autocomplete="off">
+    </label>
+  </div>
+</nav>
+
+<main id="index"></main>
+<p class="empty" id="empty" hidden>No hay prácticas con ese nombre o número.</p>
+
+<footer class="colophon">
+  <img src="assets/dharmachakra.svg" alt="" width="40" height="40">
+  <p>Que todos los seres sean felices</p>
+  <p class="folio">VAJRAKULA · MMXXVI</p>
+</footer>
+
+<div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="r-name" hidden>
+  <div class="reader-bar">
+    <button class="link" id="r-close" type="button">← Índice</button>
+    <div class="reader-nav">
+      <button class="link" id="r-prev" type="button">‹ Anterior</button>
+      <button class="link" id="r-next" type="button">Siguiente ›</button>
+    </div>
+  </div>
+  <article class="reader-body">
+    <figure class="reader-figure"><img id="r-img" alt=""></figure>
+    <div class="reader-text">
+      <p class="eyebrow" id="r-section"></p>
+      <p class="folio" id="r-folio"></p>
+      <h2 id="r-name"></h2>
+      <p class="gloss" id="r-gloss"></p>
+      <div class="rule"></div>
+      <div id="r-blocks"></div>
+    </div>
+  </article>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

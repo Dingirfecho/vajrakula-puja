@@ -1,5 +1,23 @@
 # Web
 
-Primera entrega. Página con el índice de las 108 prácticas por sección, una página por práctica con su imagen y su texto, y las secciones comunes (armado del plato, dedicación, calendario).
+Primera versión: índice de las 108 prácticas por las cinco secciones del libro, con la imagen de cada una, y una vista de lectura por práctica. Colores y tipografía del Vajrakula Design System.
 
-Lee `content/practices.json`, `content/practices/` y `assets/images/web/`. Tecnología a definir.
+## Cómo verla
+
+Abrí `apps/web/index.html` en el navegador. Funciona sin servidor.
+
+- Las pestañas de arriba saltan a cada sección.
+- El buscador filtra por nombre (sin importar los diacríticos: "tara" encuentra "Tārā") o por número. Enter abre la primera.
+- Cada práctica tiene su dirección, por ejemplo `index.html#/41`. Con las flechas ← → se pasa a la anterior o la siguiente, y Esc vuelve al índice.
+
+## Archivos
+
+| Archivo | Qué es |
+|---|---|
+| `index.html` | La página |
+| `styles.css` | Estilos, con los tokens del Design System |
+| `app.js` | Índice, búsqueda y lector |
+| `data.js` | Datos generados desde `content/`. No editar a mano |
+
+Si cambia algo en `content/`, regenerá los datos con `python3 scripts/build-web-data.py`.
+Las imágenes salen de `assets/images/thumbs/` (índice) y `assets/images/web/` (lector).

@@ -22,6 +22,10 @@
 4. Vidyārāja (63 a 107)
 5. The Dharmapala (108)
 
+## Texto de las prácticas
+
+`practices-en.json` tiene el texto en inglés de las 108 prácticas, extraído del libro. Cada práctica es una lista de bloques: `prose` (instrucciones), `verse` (oraciones) y `mantra`. Las secciones de `practices.json` tienen además su `intro`. La extracción fue automática: conviene revisarla contra el libro.
+
 ## Próximo paso
 
 En `practices/` va un archivo por práctica (`007-avalokiteshvara-khasarpani.md`) con su texto: la visualización, la oración, el mantra de nombre y la oración de bendición. En `common/` va lo que se repite en todas: el armado del plato de ofrendas, el mantra de ofrendas, la dedicación final y el calendario de práctica.

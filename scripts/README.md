@@ -10,7 +10,7 @@ Necesita ImageMagick (`brew install imagemagick` en Mac). Si no está, en Mac us
 # 1. Antes de subir: achica tus PNG a 2400 px y los copia a assets/images/originals/
 ./scripts/optimize-images.sh prepare ~/Desktop/imagenes-pujas
 
-# 2. Genera assets/images/web/N.jpg (1200 px) y assets/images/thumbs/N.jpg (400 px)
+# 2. Genera assets/images/web/N.jpg (1200 px) y assets/images/thumbs/N.jpg (600 px)
 ./scripts/optimize-images.sh derive
 ```
 

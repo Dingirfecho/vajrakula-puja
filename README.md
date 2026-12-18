@@ -24,7 +24,7 @@ vajrakula-puja/
 │       ├── IMAGENES.md      Qué práctica es cada número (1.png a 108.png)
 │       ├── originals/       1.png … 108.png (ver abajo)
 │       ├── web/             Versión para pantalla, generada por script
-│       └── thumbs/          Miniaturas, generadas por script
+│       └── thumbs/          Miniaturas (600 px), generadas por script
 ├── apps/
 │   ├── web/                 Página web
 │   ├── ios/                 App de iPhone

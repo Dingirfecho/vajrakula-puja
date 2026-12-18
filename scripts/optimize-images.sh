@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Achica las imágenes de las 108 prácticas (1.png … 108.png).
 #   prepare <carpeta>  -> assets/images/originals (PNG, 2400 px de lado mayor, mismo nombre)
-#   derive             -> assets/images/web (JPG, 1200 px) y assets/images/thumbs (JPG, 400 px)
+#   derive             -> assets/images/web (JPG, 1200 px) y assets/images/thumbs (JPG, 600 px)
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -38,7 +38,7 @@ case "${1:-}" in
     process "$2" "$IMG/originals" 2400 95 png ;;
   derive)
     process "$IMG/originals" "$IMG/web" 1200 82 jpg
-    process "$IMG/originals" "$IMG/thumbs" 400 80 jpg ;;
+    process "$IMG/originals" "$IMG/thumbs" 600 78 jpg ;;
   *)
     echo "Uso: $0 prepare <carpeta> | $0 derive" >&2; exit 1 ;;
 esac

@@ -4,31 +4,36 @@
       "id": "munindra",
       "title": "I. Munindra",
       "from": 1,
-      "to": 5
+      "to": 5,
+      "intro": "Here are the prayers to the Fourth Buddha of this Fortunate Eon, in various appearances and arrangements."
     },
     {
       "id": "trikula-natha",
       "title": "II. Trikula Nātha",
       "from": 6,
-      "to": 37
+      "to": 37,
+      "intro": "Here are the Prayers for the Three Lords of the Family: Avalokiteshvara, Manjushri and Vajrapani."
     },
     {
       "id": "sarvabuddha-matr",
       "title": "III. Sarvabuddha Mātṛ",
       "from": 38,
-      "to": 62
+      "to": 62,
+      "intro": "Here are the practices for the Mothers of all the Buddhas."
     },
     {
       "id": "vidyaraja",
       "title": "IV. Vidyārāja",
       "from": 63,
-      "to": 107
+      "to": 107,
+      "intro": "Here are the practices for the Kings of Vidhya, those Mahasiddhas who have reached the ultimate attainment, together with deities of the perfect knowledge of all the Buddhas."
     },
     {
       "id": "dharmapala",
       "title": "V. The Dharmapala",
       "from": 108,
-      "to": 108
+      "to": 108,
+      "intro": "Here is the practice of the Dharmapala that protects these pujas."
     }
   ],
   "practices": [
