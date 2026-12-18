@@ -148,7 +148,11 @@
 
   function blockText(p, b) {
     if (b.type === 'mantra') return b.text;
-    if (b.common) return tr(`common.${b.common}`).replace('{name}', b.name || '');
+    if (b.common) {
+      // Algunos idiomas escriben el nombre de la oración de bendición en su alfabeto.
+      const names = (I18N[lang] && I18N[lang].names) || {};
+      return tr(`common.${b.common}`).replace('{name}', names[p.n] || b.name || '');
+    }
     const t = I18N[lang] && I18N[lang].practices && I18N[lang].practices[p.n];
     return (t && t[b.key]) || I18N.en.practices[p.n][b.key];
   }

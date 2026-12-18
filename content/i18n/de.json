@@ -1,0 +1,137 @@
+{
+ "ui": {
+  "eyebrow": "Die Upadesha-Unterweisungen von Guru Vimalamitra",
+  "title": "Die 108 Praktiken",
+  "titleEm": "von Oddiyana",
+  "byline": "Lama Dorje Sherab · Vorwort von Lama Fede Andino",
+  "search": "Nach Name oder Nummer suchen",
+  "empty": "Keine Praxis passt zu diesem Namen oder dieser Nummer.",
+  "back": "Übersicht",
+  "prev": "Vorherige",
+  "next": "Nächste",
+  "language": "Sprache",
+  "footer": "Mögen alle Wesen glücklich sein",
+  "note": "Übersetzung des englischen Originals. Namen und Mantras bleiben wie im Buch."
+ },
+ "common": {
+  "pray": "Bete dies so oft du kannst, mit gefalteten Händen, und rezitiere:",
+  "offer": "Dann bringe die Opfergaben so dar:",
+  "offerNote": "Während du das Mantra sprichst, strömen Opfergaben jeder Art wie endlose Wolken aus; mit AH gibt es keinerlei Unterschied mehr zwischen allen Phänomenen und den Opfergaben selbst.",
+  "sindhur": "Dann nimm etwas Sindhur-Pulver aus dem Rad in der Mitte, gib es auf die Stirn zwischen die Augen, auf die Kehle und auf das Herz, und bete:",
+  "dedicate": "Dann widme zum Abschluss auf die Weise, die am Ende dieses Textes beschrieben ist.",
+  "blessing": "Durch den Segen von {name}\nUnd durch die Wahrheit des abhängigen Entstehens\nMögen die Handlungen meines Körpers, meiner Rede und meines Geistes\nAllein der Befreiung der umherwandernden Wesen dienen."
+ },
+ "sections": {
+  "munindra": "Hier sind die Gebete an den Vierten Buddha dieses Glücklichen Zeitalters, in seinen verschiedenen Erscheinungen und Anordnungen.",
+  "trikula-natha": "Hier sind die Gebete an die Drei Herren der Familie: Avalokiteshvara, Manjushri und Vajrapani.",
+  "sarvabuddha-matr": "Hier sind die Praktiken für die Mütter aller Buddhas.",
+  "vidyaraja": "Hier sind die Praktiken für die Könige des Wissens, jene Mahasiddhas, die die höchste Verwirklichung erlangt haben, zusammen mit den Gottheiten des vollkommenen Wissens aller Buddhas.",
+  "dharmapala": "Hier ist die Praxis des Dharmapala, der diese Pujas beschützt."
+ },
+ "glosses": {
+  "1": "Shakyamuni, Herr der Welt",
+  "2": "Munindra mit den Acht Großen Bodhisattvas",
+  "3": "Munindra der Vier Weisen, Macht zu ergreifen",
+  "4": "Stehender Löwe der Shakyas",
+  "5": "Munindra, der die Zeit segnet",
+  "6": "Die Drei Herren der Familien vereint",
+  "12": "Blaue Kehle",
+  "14": "Der mit der schönen Kehle",
+  "15": "Zerstörer des Samsara",
+  "16": "Juwelenträger",
+  "17": "Roter Manjushri",
+  "18": "Löwengebrüll",
+  "19": "Rezitation der Namen",
+  "20": "Herr der Rede",
+  "21": "Weißer Manjushri",
+  "22": "Zorniger tanzender Manjushri",
+  "23": "Manjushri, der Angriffe zurückwendet",
+  "24": "Manjushri, Wolke der Gottheiten",
+  "25": "Manjushri, König der Rede",
+  "26": "Manjugosha des Dharmadhatu",
+  "27": "Schwarzer Manjushri",
+  "30": "Vajrapani in friedlicher Gestalt",
+  "31": "Blau gekleideter Vajrapani",
+  "32": "Vajrapani, der mit großer Kraft kommt",
+  "33": "Vajrapani, Schützer des Ortes",
+  "34": "Achala und Vajrapani vereint",
+  "35": "Vajrapani, der HUM ertönen lässt",
+  "36": "Vajrapani, Sieger über die Welten",
+  "37": "Vajrapani mit der Gandha-Keule",
+  "40": "Weiße Tara",
+  "41": "Tara, die die acht großen Ängste vertreibt",
+  "42": "Die 21 Taras",
+  "43": "Rote Tara",
+  "44": "Schwarze Tara",
+  "46": "Tanzende rote Sarasvati",
+  "47": "Goldene Sarasvati",
+  "49": "Grüne Vasudhara",
+  "50": "Schwarze Vasudhara",
+  "52": "Zornige Marici",
+  "54": "Rote Parnashavari",
+  "60": "Große Pfauenherrin"
+ },
+ "practices": {
+  "1": [
+   "Um jeden Dharma zu verstehen, zur höchsten Zuflucht zu gelangen oder leicht durch das Tor des Sravakayana und des Mahayana einzutreten, praktiziere so.",
+   "Vor dir ist Buddha Shakyamuni, golden, mit der Mudra des Gleichmuts, die Erde berührend, umgeben von Bodhisattvas, Yakshas, Devas und allen großen Herren der Welt:",
+   "Shakyamuni, Herr der Welt,\nVierte Lampe dieses Glücklichen Zeitalters,\nZu dir nehme ich mit Hingabe in meinen drei Toren Zuflucht,\nIch bitte dich, gewähre mir deinen Segen und deinen Schutz!"
+  ],
+  "2": [
+   "Um die Kraft der acht Bodhisattvas unter dem Segen des Munindra zu erlangen und all sein Bemühen den anderen zuzuwenden, praktiziere so.",
+   "Vor dir ist Buddha Shakyamuni, golden, mit der Mudra des Gleichmuts, die Erde berührend, und um ihn herum in den acht Richtungen sind die acht Bodhisattvas, alle sitzend, in den Roben der Bhikshus und golden wie der Muni; sie sind umgeben von Bodhisattvas, Yakshas, Devas und allen großen Herren der Welt:",
+   "Shakyamuni, Herr der Welt,\nZusammen mit deinen acht wichtigsten Erben,\nStrahlend, mit Sicht und Mitgefühl,\nWie die herrliche Sonne und ihre Strahlen, gewähre Segen,\nMit dem Mitgefühl Lokeshvaras, der Weisheit Manjushris, der Kraft Vajrapanis, der Güte Maitris, der großen Hingabe Ksitigarbhas,\nAkashagarbhas Stärke, die niederen Bereiche emporzuheben,\nSamantabhadras Praxis und\nSarvanivarana-Vishkambhin, der Hindernisse zerstört,\nWie acht beständige Glieder gewähre uns deine eigene Fähigkeit,\nUnd möge die Frucht jeder unserer Handlungen alles durchdringendes Glück, Mitgefühl, Freude und Gleichmut hervorbringen,\nMit dauerhafter Freiheit für alle Welten, jetzt sogleich!"
+  ],
+  "3": [
+   "Um die Kraft des Befriedens, des Reichtums, der Verbreitung des Ansehens und des Schutzes der Mittel zu erlangen, praktiziere so.",
+   "Vor dir ist Buddha Shakyamuni, golden, mit der Mudra des Gleichmuts, die Erde berührend, und um ihn herum sind vier Träger der Macht, alle sitzend: weiß im Osten, den Berg Meru haltend; golden im Süden, eine Schale voller Juwelen haltend; rot im Westen, einen Stupa haltend, auf dessen Spitze Sonne und Mond sind; und dunkelblau im Norden, eine Festung haltend; sie sind umgeben von Bodhisattvas, Yakshas, Devas und allen großen Herren der Welt:",
+   "Shakyamuni, Herr der Welt,\nTräger der Vier Großen Ausdrucksformen der Macht,\nGewähre mir die Siddhis von Frieden, Reichtum, Ansehen und Schutz,\nOhne Verzug, um alle leidenden umherwandernden Wesen zu befreien!"
+  ],
+  "4": [
+   "Um die Wahrheit der Lehren über alles zu erlangen, was Schaden verursacht, praktiziere so.",
+   "Vor dir ist Buddha Shakyamuni, golden, stehend, die rechte Hand in der Lehr-Mudra auf Herzhöhe und die linke in der drohenden Mudra nach unten weisend; er ist umgeben von Bodhisattvas, Yakshas, Devas und allen großen Herren der Welt:",
+   "Shakyamuni, Herr der Welt,\nMeister der Lehren und Bezwinger aller Böswilligen durch die Kraft des Drehens des Dharma-Rades,\nMögen alle, die Schaden anrichten, kommen und die Gelübde der Befreiung nehmen!"
+  ],
+  "5": [
+   "Um jeden Lebensabschnitt zu segnen, besonders bei großen Veränderungen, praktiziere so.",
+   "Vor dir ist Buddha Shakyamuni, golden, sitzend mit der Mudra des Gleichmuts und die Erde berührend; um ihn herum sind die zwölf großen Stationen seines Lebens, jede in Kreisen aus Regenbogenlicht, klar sichtbar:",
+   "Shakyamuni, Herr der Welt,\nVon Tushita herabsteigend zeigtest du den Weg durch Geburt und Tod,\nIn den Mutterleib eintretend zeigtest du, wie ein Rupakaya sich manifestiert,\nMit deinen ersten Schritten zeigtest du die Zuversicht des Weges,\nDie Felder des Lernens meisternd vervollkommnetest du das Wissen,\nMit deinem königlichen Leben zeigtest du die Vergeblichkeit des Ich-Festhaltens,\nDurch Entsagung führtest du die Wesen aus dem Kreislauf des Leidens,\nAskese übend zeigtest du Ausdauer in der Praxis,\nMara überwindend zeigtest du den Weg darüber hinaus,\nDie Befreiung erlangend öffnetest du auf einmal alle Tore des Dharma,\nDas Rad des Dharma drehend unterschiedest du auf relativer Ebene alle Fahrzeuge,\nVon Extremisten bedrängt, ließest du ihre Yantras lächelnd zu Staub zerfallen,\nIn deinem Parinirvana zeigtest du die Wahrheit der Vergänglichkeit,\nIn allen Abschnitten des Laien- und Klosterlebens bitten wir dich,\nSegne die Abschnitte unserer Zeit, um uns von der Dualität zu befreien!",
+   "Dann widme zum Abschluss auf die Weise, die am Ende dieses Textes beschrieben ist. Damit enden die Gebete an den Munindra."
+  ],
+  "6": [
+   "Um den Segen aller drei Herren zugleich zu erlangen, praktiziere auf diese Weise:",
+   "Vor dir ist Avalokiteshvara, vierarmig und weiß, mit dem orangefarbenen Manjushri zu seiner Rechten und dem blauen, zornvollen Vajrapani zu seiner Linken:",
+   "Avalokiteshvara, Herr des Mitgefühls,\nManjushri, Herr der Weisheit,\nVajrapani, Herr der Kraft,\nGewährt mir die Vereinigung eurer Segnungen und Siddhis!"
+  ],
+  "7": [
+   "Um den Segen von Khasarpani zu erlangen, der besonders hilft, dass Mitgefühl leicht entsteht:",
+   "Vor dir ist Avalokiteshvara, zweiarmig, weiß, in der königlichen Haltung:",
+   "Avalokiteshvara Khasarpani,\nDer mühelos Mitgefühl entstehen lässt,\nEntspannt in allen Umständen,\nGewähre deinen Segen, damit die vier Unermesslichen ganz natürlich entstehen!"
+  ],
+  "8": [
+   "Um den Segen von Caturbhuja zu erlangen, der besonders hilft, die Buddha-Natur in allen Wesen zu jeder Zeit zu zeigen, praktiziere so:",
+   "Vor dir ist Avalokiteshvara, vierarmig; die beiden mittleren halten ein Juwel, die anderen einen weißen Lotus und eine Mala; er ist weiß, in Padmasana:",
+   "Avalokiteshvara, Herr mit vier Armen,\nDein allsehender Blick sieht alle, die leiden,\nUnd in der Sicht verweilend vergisst du nie die Natur der umherwandernden Wesen,\nBitte gewähre deinen Segen jetzt sogleich!"
+  ],
+  "9": [
+   "Um den Segen von Amoghapasa zu erlangen, der den Geist aller Wesen mit dem Lasso zum Dharma zieht und jene bindet, die Schaden anrichten, praktiziere so:",
+   "Vor dir ist Avalokiteshvara, zweiarmig, weiß, in der königlichen Haltung, mit der rechten Hand einen Wasserkristall emporhaltend und mit der linken eine Schlinge haltend:",
+   "Avalokiteshvara Amoghapasha,\nOffenbare unmittelbar die Natur aller Wesen,\nUnd binde mit Liebe und Güte jene, die schädlich handeln,\nIn Hingabe bitten wir, gewähre deinen Segen!"
+  ],
+  "10": [
+   "Um den Segen von Gīteśvara zu erlangen, die in weiblicher Gestalt erscheint und zeigt, dass auch das Geschlecht leer ist und Buddhas dennoch in allen Ausdrucksformen des Geschlechts erscheinen können, praktiziere auf diese Weise:",
+   "Vor dir ist Gīteśvara, weiblich im Ausdruck, in schönen weißen Gewändern und mit Juwelen geschmückt, rötlich-weiß, tanzend und singend:",
+   "Gīteśvara, die du den Klang der Welt wahrnimmst, du singst,\nHöre die Rufe der Wesen der sechs Bereiche,\nZögere jetzt nicht, sondern handle schnell, um von allen Extremen zu befreien,\nUnd gewähre deinen grenzenlosen Segen!"
+  ],
+  "11": [
+   "Um den Segen von Lokanatha zu erlangen, dem Herrn der ganzen Erde, besonders kraftvoll in der eigenen Region, um Geister zu befrieden und Tiere zu schützen, denen Leid zugefügt wird:",
+   "Vor dir ist Lokanatha, stehend, weiß, mit der Abhaya-Mudra in der rechten Hand und in der linken eine Vase, aus der Amrita fließt:",
+   "Avalokiteshvara Lokanatha, Beschützer der Wesen,\nBefriede alle Konflikte und gewähre unerschütterliche Stabilität,\nMögen alle umherwandernden Wesen, besonders die Tiere, Schutz und Nahrung finden,\nBitte gewähre deinen Segen jetzt sogleich!"
+  ],
+  "12": [
+   "Um den Segen von Nīlakaṇṭha Avalokiteśvara zu erlangen, der Gifte auf allen Ebenen vertreibt, praktiziere so:",
+   "Vor dir ist Lokanatha, mit der Mudra des Gleichmuts, einem blühenden weißen Lotus und blauer Kehle:",
+   "Nīlakaṇṭha Avalokiteśvara, Herr, der die Gifte vertreibt,\nÄußerlich beseitige alle körperlichen Gifte, eingenommen oder anders,\nInnerlich verwandle die drei Gifte, im Geheimen verwandle die Selbstsucht,\nUnd bitte gewähre deinen Segen jetzt sogleich!"
+  ]
+ }
+}

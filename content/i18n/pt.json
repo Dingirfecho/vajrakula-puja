@@ -1,0 +1,137 @@
+{
+ "ui": {
+  "eyebrow": "Instruções Upadesha de Guru Vimalamitra",
+  "title": "As 108 práticas",
+  "titleEm": "de Oddiyana",
+  "byline": "Lama Dorje Sherab · prefácio de Lama Fede Andino",
+  "search": "Buscar por nome ou número",
+  "empty": "Nenhuma prática com esse nome ou número.",
+  "back": "Índice",
+  "prev": "Anterior",
+  "next": "Seguinte",
+  "language": "Idioma",
+  "footer": "Que todos os seres sejam felizes",
+  "note": "Tradução do original em inglês. Os nomes e os mantras são mantidos como no livro."
+ },
+ "common": {
+  "pray": "Reze isto tantas vezes quanto puder, com as mãos unidas, recitando:",
+  "offer": "Depois faça as oferendas assim:",
+  "offerNote": "Ao dizer o mantra, toda espécie de oferendas se expande como nuvens infinitas; com AH não há diferença alguma entre todos os fenômenos e as próprias oferendas.",
+  "sindhur": "Depois, tome um pouco do pó de sindhur da roda do centro, coloque-o na testa entre os olhos, na garganta e no coração, e reze:",
+  "dedicate": "Depois dedique para concluir, da maneira descrita no final deste texto.",
+  "blessing": "Pelas bênçãos de {name},\nE pela verdade da interdependência,\nQue as ações do meu corpo, fala e mente\nSejam apenas para o benefício da libertação dos seres errantes."
+ },
+ "sections": {
+  "munindra": "Estas são as orações ao Quarto Buda deste Éon Afortunado, em suas várias aparências e disposições.",
+  "trikula-natha": "Estas são as orações aos Três Senhores da Família: Avalokiteshvara, Manjushri e Vajrapani.",
+  "sarvabuddha-matr": "Estas são as práticas das Mães de todos os Budas.",
+  "vidyaraja": "Estas são as práticas dos Reis do Conhecimento, os Mahasiddhas que alcançaram a realização última, junto com as deidades do conhecimento perfeito de todos os Budas.",
+  "dharmapala": "Esta é a prática do Dharmapala que protege estas pujas."
+ },
+ "glosses": {
+  "1": "Shakyamuni, Senhor do Mundo",
+  "2": "Munindra com os Oito Grandes Bodhisattvas",
+  "3": "Munindra das Quatro Maneiras de Tomar o Poder",
+  "4": "Leão dos Shakyas em pé",
+  "5": "Munindra que abençoa o tempo",
+  "6": "Os Três Senhores das Famílias unidos",
+  "12": "Garganta Azul",
+  "14": "O da Garganta Bela",
+  "15": "Destruidor do Samsara",
+  "16": "Portador da Joia",
+  "17": "Manjushri Vermelho",
+  "18": "Rugido do Leão",
+  "19": "Recitação dos Nomes",
+  "20": "Senhor da Fala",
+  "21": "Manjushri Branco",
+  "22": "Manjushri Irado Dançante",
+  "23": "Manjushri que repele os ataques",
+  "24": "Manjushri, Nuvem de Deidades",
+  "25": "Manjushri, Rei da Fala",
+  "26": "Manjugosha do Dharmadhatu",
+  "27": "Manjushri Negro",
+  "30": "Vajrapani de forma pacífica",
+  "31": "Vajrapani vestido de azul",
+  "32": "Vajrapani que chega com grande poder",
+  "33": "Vajrapani protetor do lugar",
+  "34": "Achala e Vajrapani unidos",
+  "35": "Vajrapani que faz soar HUM",
+  "36": "Vajrapani vitorioso sobre os mundos",
+  "37": "Vajrapani da clava de Gandha",
+  "40": "Tara Branca",
+  "41": "Tara que dissipa os oito grandes medos",
+  "42": "As 21 Taras",
+  "43": "Tara Vermelha",
+  "44": "Tara Negra",
+  "46": "Sarasvati Vermelha Dançante",
+  "47": "Sarasvati Dourada",
+  "49": "Vasudhara Verde",
+  "50": "Vasudhara Negra",
+  "52": "Marici Irada",
+  "54": "Parnashavari Vermelha",
+  "60": "Grande Senhora Pavão"
+ },
+ "practices": {
+  "1": [
+   "Para compreender qualquer Dharma, chegar ao refúgio último ou entrar com facilidade pela porta do Sravakayana e do Mahayana, pratique assim.",
+   "À frente está o Buda Shakyamuni, de cor dourada, com o mudra da equanimidade, tocando a terra, cercado de Bodhisattvas, Yakshas, Devas e todos os grandes Senhores do Mundo:",
+   "Shakyamuni, Senhor do Mundo,\nQuarta Lâmpada deste Éon Afortunado,\nA ti, com devoção nas minhas três portas, eu tomo refúgio,\nEu te peço, concede-me tua bênção e proteção!"
+  ],
+  "2": [
+   "Para obter o poder dos oito Bodhisattvas sob a bênção do Munindra, e para voltar todo o próprio esforço para os outros, pratique assim.",
+   "À frente está o Buda Shakyamuni, de cor dourada, com o mudra da equanimidade, tocando a terra, e ao seu redor, nas oito direções, estão os oito bodhisattvas, todos sentados, vestindo os hábitos dos Bhikshus e de cor dourada como o Muni; estão cercados de Bodhisattvas, Yakshas, Devas e todos os grandes Senhores do Mundo:",
+   "Shakyamuni, Senhor do Mundo,\nJunto com teus oito herdeiros principais,\nRadiante, com a Visão e a Compaixão,\nComo o sol glorioso e seus raios, concede tuas bênçãos,\nCom a compaixão de Lokeshvara, a sabedoria de Manjushri, o poder de Vajrapani, a bondade de Maitri, a grande dedicação de Ksitigarbha,\nA força de Akashagarbha para elevar os reinos inferiores,\nA prática de Samantabhadra e\nSarvanivarana-Vishkambhin que destrói os obstáculos,\nComo oito membros duradouros, concede-nos tua própria capacidade,\nE que o fruto de cada ação que fizermos dê origem a uma felicidade, compaixão, alegria e equanimidade que tudo permeiem,\nCom liberdade duradoura para todos os mundos, agora mesmo!"
+  ],
+  "3": [
+   "Para obter o poder de pacificar, da riqueza, de espalhar a fama e de proteger os recursos, pratique assim.",
+   "À frente está o Buda Shakyamuni, de cor dourada, com o mudra da equanimidade, tocando a terra, e ao seu redor há quatro portadores de poder, todos sentados: branco no leste, segurando o monte Meru; dourado no sul, segurando uma tigela de joias; vermelho no oeste, segurando uma estupa em cujo topo estão o sol e a lua; e azul-escuro no norte, segurando uma fortaleza; estão cercados de Bodhisattvas, Yakshas, Devas e todos os grandes Senhores do Mundo:",
+   "Shakyamuni, Senhor do Mundo,\nPortador das Quatro Grandes Expressões de Poder,\nConcede-me os Siddhis da Paz, da Riqueza, da Fama e da Proteção,\nSem demora, para libertar todos os seres errantes que sofrem!"
+  ],
+  "4": [
+   "Para obter a verdade dos ensinamentos sobre tudo o que causa dano, pratique assim.",
+   "À frente está o Buda Shakyamuni, de cor dourada, em pé, com a mão direita no mudra do ensinamento à altura do coração e a esquerda no mudra ameaçador apontando para baixo; está cercado de Bodhisattvas, Yakshas, Devas e todos os grandes Senhores do Mundo:",
+   "Shakyamuni, Senhor do Mundo,\nMestre dos Ensinamentos e Domador de Todos os Malévolos pelo Poder do Giro da Roda do Dharma,\nQue todos os que causam dano venham tomar os Votos da libertação!"
+  ],
+  "5": [
+   "Para abençoar cada uma das etapas da vida, especialmente ao fazer grandes mudanças, pratique assim.",
+   "À frente está o Buda Shakyamuni, de cor dourada, sentado com o mudra da equanimidade e tocando a terra; ao seu redor estão as doze grandes etapas da sua vida, cada uma em círculos de luz de arco-íris, claramente visíveis:",
+   "Shakyamuni, Senhor do Mundo,\nDescendo de Tushita mostraste o caminho através do nascimento e da morte,\nEntrando no ventre mostraste como manifestar um Rupakaya,\nDando teus primeiros passos mostraste a confiança do caminho,\nDominando os campos do saber aperfeiçoaste o conhecimento,\nCom tua vida real mostraste a futilidade do apego ao eu,\nPela renúncia guiaste os seres para fora do ciclo do sofrimento,\nPraticando a austeridade mostraste a perseverança na prática,\nVencendo Mara mostraste o caminho para ir além,\nAlcançando a Libertação abriste de uma vez todas as portas do Dharma,\nGirando a Roda do Dharma distinguiste no relativo todos os veículos,\nAssediado pelos extremistas, com um sorriso reduziste seus yantras a pó,\nEm teu parinirvana mostraste a verdade da impermanência,\nEm todas as etapas da vida leiga e monástica, nós te pedimos,\nAbençoa as etapas do nosso tempo para nos libertar da dualidade!",
+   "Depois dedique para concluir, da maneira descrita no final deste texto. Aqui terminam as orações ao Munindra."
+  ],
+  "6": [
+   "Para obter a bênção dos três Senhores de uma só vez, pratique desta maneira:",
+   "À frente está Avalokiteshvara, de quatro braços e branco, com Manjushri alaranjado à sua direita e Vajrapani azul e irado à sua esquerda:",
+   "Avalokiteshvara, Senhor da Compaixão,\nManjushri, Senhor da Sabedoria,\nVajrapani, Senhor do Poder,\nConcedei-me a união de vossas bênçãos e siddhis!"
+  ],
+  "7": [
+   "Para obter a bênção de Khasarpani, que ajuda especialmente a compaixão a surgir com facilidade:",
+   "À frente está Avalokiteshvara, de dois braços, branco, na postura real:",
+   "Avalokiteshvara Khasarpani,\nQue com facilidade fazes surgir a compaixão,\nRelaxado em todas as circunstâncias,\nConcede tua bênção para que os quatro incomensuráveis surjam naturalmente!"
+  ],
+  "8": [
+   "Para obter a bênção de Caturbhuja, que ajuda especialmente a mostrar a Natureza de Buda em todos os seres a todo momento, pratique assim:",
+   "À frente está Avalokiteshvara, de quatro braços; os dois centrais seguram uma joia, os outros seguram um lótus branco e um mala; é de cor branca, em padmasana:",
+   "Avalokiteshvara, Senhor de Quatro Braços,\nTeu olhar que tudo vê vê todos os que sofrem,\nE permanecendo na Visão, nunca esqueces a natureza dos seres errantes,\nPor favor, concede tua bênção agora mesmo!"
+  ],
+  "9": [
+   "Para obter a bênção de Amoghapasa, que laça as mentes de todos os seres para o Dharma e amarra os que causam dano, pratique assim:",
+   "À frente está Avalokiteshvara, de dois braços, branco, na postura real, com a mão direita erguendo um cristal de água e a esquerda segurando um laço:",
+   "Avalokiteshvara Amoghapasha,\nRevela diretamente a natureza de todos os seres,\nE amarra com amor e bondade os que agem com dano,\nCom devoção pedimos, concede tuas bênçãos!"
+  ],
+  "10": [
+   "Para obter a bênção de Gīteśvara, que aparece em forma feminina e mostra que o gênero também é vazio, e ainda assim que os Budas podem surgir em todas as expressões de gênero, pratique desta maneira:",
+   "À frente está Gīteśvara, de expressão feminina, com belas vestes brancas e adornada de joias, de cor branco-avermelhada, dançando e cantando:",
+   "Gīteśvara, que percebes o som do mundo, tu cantas,\nOuve os clamores dos seres dos seis reinos,\nNão hesites agora, age depressa para libertar de todos os extremos,\nE concede tuas bênçãos ilimitadas!"
+  ],
+  "11": [
+   "Para obter a bênção de Lokanatha, que é o senhor de toda a terra, especialmente poderoso na própria região para pacificar os espíritos e proteger os animais que estão sendo maltratados:",
+   "À frente está Lokanatha, em pé, de cor branca, com o mudra Abhaya na mão direita e na esquerda um vaso que derrama Amrita:",
+   "Avalokiteshvara Lokanatha, Protetor dos Seres,\nPacifica todos os conflitos e concede uma estabilidade inabalável,\nQue todos os seres errantes, em especial os animais, tenham abrigo e alimento,\nPor favor, concede tuas bênçãos agora mesmo!"
+  ],
+  "12": [
+   "Para obter a bênção de Nīlakaṇṭha Avalokiteśvara, que dissipa todos os níveis de venenos, pratique assim:",
+   "À frente está Lokanatha, com o mudra da equanimidade, um lótus branco desabrochado e a garganta azul:",
+   "Nīlakaṇṭha Avalokiteśvara, Senhor que Dissipa os Venenos,\nExternamente, remove todos os venenos físicos, ingeridos ou não,\nInternamente, transforma os três venenos; secretamente, transforma o egoísmo,\nE por favor, concede tuas bênçãos agora mesmo!"
+  ]
+ }
+}

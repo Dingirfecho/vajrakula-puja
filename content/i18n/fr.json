@@ -1,0 +1,137 @@
+{
+ "ui": {
+  "eyebrow": "Les instructions Upadesha de Guru Vimalamitra",
+  "title": "Les 108 pratiques",
+  "titleEm": "d’Oddiyana",
+  "byline": "Lama Dorje Sherab · préface de Lama Fede Andino",
+  "search": "Chercher par nom ou numéro",
+  "empty": "Aucune pratique ne correspond à ce nom ou à ce numéro.",
+  "back": "Index",
+  "prev": "Précédente",
+  "next": "Suivante",
+  "language": "Langue",
+  "footer": "Puissent tous les êtres être heureux",
+  "note": "Traduction de l’original anglais. Les noms et les mantras sont conservés comme dans le livre."
+ },
+ "common": {
+  "pray": "Priez ainsi autant de fois que vous le pouvez, les mains jointes, en récitant :",
+  "offer": "Puis faites les offrandes ainsi :",
+  "offerNote": "En disant le mantra, toutes sortes d’offrandes se répandent comme des nuages sans fin ; avec AH, il n’y a plus aucune différence entre tous les phénomènes et les offrandes elles-mêmes.",
+  "sindhur": "Puis prenez un peu de poudre de sindhur de la roue au centre, posez-la sur le front entre les yeux, sur la gorge et sur le cœur, et priez :",
+  "dedicate": "Puis dédiez pour conclure, de la manière décrite à la fin de ce texte.",
+  "blessing": "Par les bénédictions de {name},\nEt par la vérité de l’interdépendance,\nPuissent les actions de mon corps, de ma parole et de mon esprit\nN’être qu’au bénéfice de la libération des êtres errants."
+ },
+ "sections": {
+  "munindra": "Voici les prières au Quatrième Bouddha de cet Éon Fortuné, sous ses diverses apparences et dispositions.",
+  "trikula-natha": "Voici les prières aux Trois Seigneurs de la Famille : Avalokiteshvara, Manjushri et Vajrapani.",
+  "sarvabuddha-matr": "Voici les pratiques des Mères de tous les Bouddhas.",
+  "vidyaraja": "Voici les pratiques des Rois de la Connaissance, ces Mahasiddhas qui ont atteint la réalisation ultime, ainsi que les déités de la connaissance parfaite de tous les Bouddhas.",
+  "dharmapala": "Voici la pratique du Dharmapala qui protège ces pujas."
+ },
+ "glosses": {
+  "1": "Shakyamuni, Seigneur du Monde",
+  "2": "Munindra avec les Huit Grands Bodhisattvas",
+  "3": "Munindra des Quatre Manières de Saisir le Pouvoir",
+  "4": "Lion des Shakyas debout",
+  "5": "Munindra qui bénit le temps",
+  "6": "Les Trois Seigneurs des Familles réunis",
+  "12": "Gorge Bleue",
+  "14": "Celui à la Belle Gorge",
+  "15": "Destructeur du Samsara",
+  "16": "Porteur du Joyau",
+  "17": "Manjushri Rouge",
+  "18": "Rugissement du Lion",
+  "19": "Récitation des Noms",
+  "20": "Seigneur de la Parole",
+  "21": "Manjushri Blanc",
+  "22": "Manjushri Courroucé Dansant",
+  "23": "Manjushri qui repousse les attaques",
+  "24": "Manjushri, Nuée de Déités",
+  "25": "Manjushri, Roi de la Parole",
+  "26": "Manjugosha du Dharmadhatu",
+  "27": "Manjushri Noir",
+  "30": "Vajrapani sous forme paisible",
+  "31": "Vajrapani vêtu de bleu",
+  "32": "Vajrapani qui arrive avec une grande puissance",
+  "33": "Vajrapani protecteur du lieu",
+  "34": "Achala et Vajrapani réunis",
+  "35": "Vajrapani qui fait résonner HUM",
+  "36": "Vajrapani vainqueur des mondes",
+  "37": "Vajrapani à la massue de Gandha",
+  "40": "Tara Blanche",
+  "41": "Tara qui dissipe les huit grandes peurs",
+  "42": "Les 21 Taras",
+  "43": "Tara Rouge",
+  "44": "Tara Noire",
+  "46": "Sarasvati Rouge Dansante",
+  "47": "Sarasvati Dorée",
+  "49": "Vasudhara Verte",
+  "50": "Vasudhara Noire",
+  "52": "Marici Courroucée",
+  "54": "Parnashavari Rouge",
+  "60": "Grande Dame Paon"
+ },
+ "practices": {
+  "1": [
+   "Pour comprendre tout Dharma, parvenir au refuge ultime ou entrer aisément par la porte du Sravakayana et du Mahayana, pratiquez ainsi.",
+   "Devant se tient le Bouddha Shakyamuni, de couleur dorée, avec le mudra de l’équanimité, touchant la terre, entouré de Bodhisattvas, de Yakshas, de Devas et de tous les grands Seigneurs du Monde :",
+   "Shakyamuni, Seigneur du Monde,\nQuatrième Lampe de cet Éon Fortuné,\nEn toi, avec dévotion dans mes trois portes, je prends refuge,\nJe t’en prie, accorde-moi ta bénédiction et ta protection !"
+  ],
+  "2": [
+   "Pour obtenir le pouvoir des huit Bodhisattvas sous la bénédiction du Munindra, et pour tourner tout son effort vers les autres, pratiquez ainsi.",
+   "Devant se tient le Bouddha Shakyamuni, de couleur dorée, avec le mudra de l’équanimité, touchant la terre, tandis qu’autour de lui, dans les huit directions, se trouvent les huit bodhisattvas, tous assis, vêtus des robes des Bhikshus et dorés comme le Muni ; ils sont entourés de Bodhisattvas, de Yakshas, de Devas et de tous les grands Seigneurs du Monde :",
+   "Shakyamuni, Seigneur du Monde,\nAvec tes huit principaux héritiers,\nRadieux, par la Vue et la Compassion,\nComme le soleil glorieux et ses rayons, accorde tes bénédictions,\nAvec la compassion de Lokeshvara, la sagesse de Manjushri, la puissance de Vajrapani, la bonté de Maitri, le grand dévouement de Ksitigarbha,\nLa force d’Akashagarbha pour élever les mondes inférieurs,\nLa pratique de Samantabhadra et\nSarvanivarana-Vishkambhin qui détruit les obstacles,\nComme huit membres durables, accorde-nous ta propre capacité,\nEt que le fruit de chacune de nos actions fasse naître un bonheur, une compassion, une joie et une équanimité qui imprègnent tout,\nAvec une liberté durable pour tous les mondes, dès maintenant !"
+  ],
+  "3": [
+   "Pour obtenir le pouvoir de pacifier, la richesse, le rayonnement de la renommée et la protection des ressources, pratiquez ainsi.",
+   "Devant se tient le Bouddha Shakyamuni, de couleur dorée, avec le mudra de l’équanimité, touchant la terre, et autour de lui se trouvent quatre détenteurs de pouvoir, tous assis : blanc à l’est, tenant le mont Meru ; doré au sud, tenant un bol de joyaux ; rouge à l’ouest, tenant un stupa au sommet duquel se trouvent le soleil et la lune ; et bleu sombre au nord, tenant une forteresse ; ils sont entourés de Bodhisattvas, de Yakshas, de Devas et de tous les grands Seigneurs du Monde :",
+   "Shakyamuni, Seigneur du Monde,\nDétenteur des Quatre Grandes Expressions du Pouvoir,\nAccorde-moi les Siddhis de la Paix, de la Richesse, de la Renommée et de la Protection,\nSans tarder, afin de libérer tous les êtres errants qui souffrent !"
+  ],
+  "4": [
+   "Pour obtenir la vérité des enseignements sur tout ce qui cause du tort, pratiquez ainsi.",
+   "Devant se tient le Bouddha Shakyamuni, de couleur dorée, debout, la main droite dans le mudra de l’enseignement au niveau du cœur et la gauche dans le mudra menaçant pointé vers le bas ; il est entouré de Bodhisattvas, de Yakshas, de Devas et de tous les grands Seigneurs du Monde :",
+   "Shakyamuni, Seigneur du Monde,\nMaître des Enseignements et Dompteur de Tous les Malveillants par la Puissance de la Mise en Mouvement de la Roue du Dharma,\nPuissent tous ceux qui nuisent venir prendre les Vœux de la libération !"
+  ],
+  "5": [
+   "Pour bénir chacune des étapes de la vie, surtout lors de grands changements, pratiquez ainsi.",
+   "Devant se tient le Bouddha Shakyamuni, de couleur dorée, assis avec le mudra de l’équanimité et touchant la terre ; autour de lui se trouvent les douze grandes étapes de sa vie, chacune dans des cercles de lumière arc-en-ciel, clairement visibles :",
+   "Shakyamuni, Seigneur du Monde,\nDescendant de Tushita, tu as montré le chemin à travers la naissance et la mort,\nEntrant dans le sein, tu as montré comment manifester un Rupakaya,\nFaisant tes premiers pas, tu as montré la confiance du chemin,\nMaîtrisant les domaines du savoir, tu as parfait la connaissance,\nPar ta vie royale, tu as montré la futilité de l’attachement au soi,\nPar le renoncement, tu as guidé les êtres hors du cycle de la souffrance,\nPratiquant l’ascèse, tu as montré l’endurance dans la pratique,\nVainquant Mara, tu as montré la voie pour aller au-delà,\nAtteignant la Libération, tu as ouvert d’un seul coup toutes les portes du Dharma,\nMettant en mouvement la Roue du Dharma, tu as distingué sur le plan relatif tous les véhicules,\nAssailli par les extrémistes, d’un sourire tu as réduit leurs yantras en poussière,\nDans ton parinirvana, tu as montré la vérité de l’impermanence,\nDans toutes les étapes de la vie laïque et monastique, nous t’en prions,\nBénis les étapes de notre temps afin de nous libérer de la dualité !",
+   "Puis dédiez pour conclure, de la manière décrite à la fin de ce texte. Ainsi s’achèvent les prières au Munindra."
+  ],
+  "6": [
+   "Pour obtenir en une seule fois la bénédiction des trois Seigneurs, pratiquez de cette manière :",
+   "Devant se tient Avalokiteshvara, à quatre bras et blanc, avec Manjushri orangé à sa droite et Vajrapani bleu et courroucé à sa gauche :",
+   "Avalokiteshvara, Seigneur de la Compassion,\nManjushri, Seigneur de la Sagesse,\nVajrapani, Seigneur de la Puissance,\nAccordez-moi l’union de vos bénédictions et de vos siddhis !"
+  ],
+  "7": [
+   "Pour obtenir la bénédiction de Khasarpani, qui aide tout particulièrement la compassion à naître aisément :",
+   "Devant se tient Avalokiteshvara, à deux bras, blanc, dans la posture royale :",
+   "Avalokiteshvara Khasarpani,\nToi qui fais naître la compassion avec aisance,\nDétendu en toutes circonstances,\nAccorde ta bénédiction pour que les quatre incommensurables naissent naturellement !"
+  ],
+  "8": [
+   "Pour obtenir la bénédiction de Caturbhuja, qui aide tout particulièrement à montrer la Nature de Bouddha en tous les êtres à tout moment, pratiquez ainsi :",
+   "Devant se tient Avalokiteshvara, à quatre bras ; les deux centraux tiennent un joyau, les autres tiennent un lotus blanc et un mala ; il est de couleur blanche, en padmasana :",
+   "Avalokiteshvara, Seigneur aux Quatre Bras,\nTon regard qui voit tout voit tous ceux qui souffrent,\nEt demeurant dans la Vue, tu n’oublies jamais la nature des êtres errants,\nJe t’en prie, accorde ta bénédiction dès maintenant !"
+  ],
+  "9": [
+   "Pour obtenir la bénédiction d’Amoghapasa, qui attrape au lasso l’esprit de tous les êtres pour les mener au Dharma et lie ceux qui nuisent, pratiquez ainsi :",
+   "Devant se tient Avalokiteshvara, à deux bras, blanc, dans la posture royale, la main droite levant un cristal d’eau et la gauche tenant un lasso :",
+   "Avalokiteshvara Amoghapasha,\nRévèle directement la nature de tous les êtres,\nEt lie avec amour et bonté ceux qui agissent de façon nuisible,\nAvec dévotion nous te le demandons, accorde tes bénédictions !"
+  ],
+  "10": [
+   "Pour obtenir la bénédiction de Gīteśvara, qui apparaît sous une forme féminine et montre que le genre aussi est vide, et pourtant que les Bouddhas peuvent apparaître dans toutes les expressions du genre, pratiquez de cette manière :",
+   "Devant se tient Gīteśvara, d’expression féminine, vêtue de belles robes blanches et parée de joyaux, d’un blanc rosé, dansant et chantant :",
+   "Gīteśvara, toi qui perçois le son du monde, tu chantes,\nEntends les cris des êtres des six mondes,\nN’hésite pas maintenant, agis vite pour libérer de tous les extrêmes,\nEt accorde tes bénédictions sans limites !"
+  ],
+  "11": [
+   "Pour obtenir la bénédiction de Lokanatha, seigneur de toute la terre, particulièrement puissant dans sa propre région pour pacifier les esprits et protéger les animaux maltraités :",
+   "Devant se tient Lokanatha, debout, de couleur blanche, la main droite dans le mudra Abhaya et la gauche tenant un vase d’où s’écoule l’Amrita :",
+   "Avalokiteshvara Lokanatha, Protecteur des Êtres,\nApaise tous les conflits et accorde une stabilité inébranlable,\nQue tous les êtres errants, surtout les animaux, soient abrités et nourris,\nJe t’en prie, accorde tes bénédictions dès maintenant !"
+  ],
+  "12": [
+   "Pour obtenir la bénédiction de Nīlakaṇṭha Avalokiteśvara, qui dissipe tous les niveaux de poisons, pratiquez ainsi :",
+   "Devant se tient Lokanatha, avec le mudra de l’équanimité, un lotus blanc épanoui et la gorge bleue :",
+   "Nīlakaṇṭha Avalokiteśvara, Seigneur qui Dissipe les Poisons,\nÀ l’extérieur, élimine tous les poisons physiques, ingérés ou autres,\nÀ l’intérieur, transforme les trois poisons ; en secret, transforme l’égoïsme,\nEt je t’en prie, accorde tes bénédictions dès maintenant !"
+  ]
+ }
+}
