@@ -1,26 +1,43 @@
 #!/usr/bin/env python3
-"""Genera apps/web/data.js a partir de content/ para que la página funcione
-también abriendo index.html directamente, sin servidor."""
-import json
+"""Genera los datos de la web a partir de content/:
+
+  apps/web/data/base.js      estructura, nombres y mantras (comunes a todos los idiomas)
+  apps/web/data/<idioma>.js  textos de cada idioma (content/i18n/<idioma>.json)
+
+Son archivos .js (y no .json) para que la página funcione también abriendo
+index.html directamente, sin servidor.
+"""
+import json, sys
 from pathlib import Path
 
-root = Path(__file__).resolve().parent.parent
-index = json.loads((root / "content/practices.json").read_text(encoding="utf-8"))
-texts = json.loads((root / "content/practices-en.json").read_text(encoding="utf-8"))
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import i18n  # noqa: E402
 
-data = {
-    "sections": index["sections"],
+LANGS = [
+    ("en", "English"), ("es", "Español"), ("pt", "Português"), ("fr", "Français"),
+    ("de", "Deutsch"), ("el", "Ελληνικά"), ("hi", "हिन्दी"), ("zh", "中文"),
+]
+out_dir = ROOT / "apps/web/data"
+out_dir.mkdir(parents=True, exist_ok=True)
+
+romans = ["I", "II", "III", "IV", "V"]
+available = [(c, l) for c, l in LANGS if (ROOT / f"content/i18n/{c}.json").exists()]
+base = {
+    "langs": [{"code": c, "label": l} for c, l in available],
+    "sections": [
+        {"id": s["id"], "roman": romans[i], "title": s["title"].split(". ", 1)[1], "from": s["from"], "to": s["to"]}
+        for i, s in enumerate(i18n.INDEX["sections"])
+    ],
     "practices": [
-        {
-            "n": p["number"],
-            "name": p["name"],
-            "english": p["english"],
-            "section": p["section"],
-            "text": texts[str(p["number"])],
-        }
-        for p in index["practices"]
+        {"n": p["number"], "name": p["name"], "section": p["section"], "blocks": i18n.split(p["number"])}
+        for p in i18n.INDEX["practices"]
     ],
 }
-out = root / "apps/web/data.js"
-out.write_text("window.PUJAS = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
-print(f"{len(data['practices'])} prácticas -> {out.relative_to(root)}")
+(out_dir / "base.js").write_text("window.PUJAS = " + json.dumps(base, ensure_ascii=False) + ";\n", encoding="utf-8")
+for code, _ in available:
+    data = json.loads((ROOT / f"content/i18n/{code}.json").read_text(encoding="utf-8"))
+    (out_dir / f"{code}.js").write_text(
+        "(window.PUJAS_I18N = window.PUJAS_I18N || {})." + code + " = " + json.dumps(data, ensure_ascii=False) + ";\n",
+        encoding="utf-8")
+print("idiomas:", ", ".join(c for c, _ in available), "->", out_dir.relative_to(ROOT))
