@@ -1,6 +1,6 @@
 {
   "appId": "com.vajrakula.puja",
-  "appName": "108 Pujas",
+  "appName": "Vajrakula - Pujas from Oddiyana",
   "webDir": "www",
   "ios": { "path": "../ios", "contentInset": "never", "backgroundColor": "#0E1525" },
   "android": { "path": "../android", "backgroundColor": "#0E1525" },
