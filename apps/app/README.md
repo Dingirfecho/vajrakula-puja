@@ -4,7 +4,7 @@ Las apps envuelven la web (`apps/web`) con [Capacitor](https://capacitorjs.com).
 
 - Proyecto iOS: `apps/ios` (abrir con Xcode)
 - Proyecto Android: `apps/android` (abrir con Android Studio)
-- Id de la app: `com.vajrakula.puja` · Nombre visible: `Vajrakula - Pujas from Oddiyana` (se cambia en `capacitor.config.json` y luego `npm run sync`)
+- Id de la app: `com.vajrakula.puja` · Nombre en las tiendas: `Vajrakula - Pujas from Oddiyana` · Nombre bajo el ícono: `108 Pujas` (iOS: `CFBundleDisplayName` en `apps/ios/App/App/Info.plist`; Android: `app_name` en `apps/android/app/src/main/res/values/strings.xml`)
 - Íconos y splash: fuentes en `assets/`, se regeneran con `npx @capacitor/assets generate` (con enlaces temporales `ios` y `android` a `../ios` y `../android`).
 
 ## Requisitos en la Mac
