@@ -1,7 +1,8 @@
 (function () {
   const { langs, sections, practices, calendar } = window.PUJAS;
   const I18N = (window.PUJAS_I18N = window.PUJAS_I18N || {});
-  const IMG = '../../assets/images/';
+  // En las apps de iPhone y Android las imágenes van dentro del paquete (window.PUJAS_IMG).
+  const IMG = window.PUJAS_IMG || '../../assets/images/';
   const CODES = langs.map((l) => l.code);
   // Letras extra para alfabetos que las tipografías del Design System no cubren.
   const EXTRA_FONTS = {
@@ -497,4 +498,9 @@
   select.addEventListener('change', () => setLang(select.value));
   window.addEventListener('hashchange', route);
   setLang(pickLang()).then(route);
+
+  // Sin conexión (no hace falta dentro de las apps, que ya traen todo).
+  if ('serviceWorker' in navigator && location.protocol === 'https:' && !window.Capacitor) {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
 })();

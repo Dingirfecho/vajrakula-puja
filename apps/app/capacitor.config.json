@@ -1,0 +1,11 @@
+{
+  "appId": "com.vajrakula.puja",
+  "appName": "108 Pujas",
+  "webDir": "www",
+  "ios": { "path": "../ios", "contentInset": "never", "backgroundColor": "#0E1525" },
+  "android": { "path": "../android", "backgroundColor": "#0E1525" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#0E1525", "showSpinner": false },
+    "StatusBar": { "style": "DARK", "backgroundColor": "#0E1525", "overlaysWebView": false }
+  }
+}
